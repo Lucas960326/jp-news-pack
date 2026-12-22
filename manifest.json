@@ -1,0 +1,118 @@
+{
+  "version": "0.7.0",
+  "generatedAt": "2026-12-21T21:29:17.600Z",
+  "mock": false,
+  "articles": [
+    {
+      "id": "jst-press-20261218-8a353310",
+      "title": "地球温暖化に伴う海洋循環の大転換～過去の超温暖化における海洋大循環の逆転と強化の痕跡を深海堆積物コア試料から発見～",
+      "titleZhTW": "因全球暖化導致的海洋環流大轉變～從深海沉積物岩芯樣本發現過去超暖化時期海洋大環流逆轉與增強的痕跡～",
+      "levelRange": "估計：N2–N1（啟發式，未校準）",
+      "levelDistribution": {
+        "N3": 3,
+        "N4": 2,
+        "N2": 2,
+        "N5": 2,
+        "N1": 2
+      },
+      "path": "articles/jst-press-20261218-8a353310.json",
+      "overallLevel": "N1",
+      "charCount": 488,
+      "publishedAt": "2026-12-18",
+      "rev": 4,
+      "topic": "environment",
+      "audioStatus": "ready",
+      "textSha256": "a4ae6eb4e4d7ee9ea7ae7d9a53913a1055e16745977b1b049c81ac6bc4fabccc",
+      "updatedAt": "2026-12-21T21:23:09.176Z"
+    },
+    {
+      "id": "jst-press-20261218-90c409c3",
+      "title": "細菌が自ら死滅してウイルスの感染拡大を防ぐ仕組みを解明～ウイルスRNAの検知によって細胞膜に穴を開ける構造体「Craspore」を発見～",
+      "titleZhTW": "闡明細菌自我死亡以阻止病毒感染擴散的機制～發現因偵測到病毒RNA而在細胞膜上打洞的結構體「Craspore」～",
+      "levelRange": "估計：N2–N1（啟發式，未校準）",
+      "levelDistribution": {
+        "N4": 2,
+        "N2": 2,
+        "N1": 2,
+        "N3": 3,
+        "N5": 2
+      },
+      "path": "articles/jst-press-20261218-90c409c3.json",
+      "overallLevel": "N1",
+      "charCount": 984,
+      "publishedAt": "2026-12-18",
+      "rev": 4,
+      "topic": "science",
+      "audioStatus": "ready",
+      "textSha256": "8b5a6ccfb4b5764ecbbe9a0f175ca8d1edaf07aa93021b93fa9192c139a4d9f4",
+      "updatedAt": "2026-12-21T21:23:09.176Z"
+    },
+    {
+      "id": "jst-press-20261217-d560f172",
+      "title": "細胞のストレスが自然免疫を強める新たな仕組みを発見～「核小体」の異常によって生じる特殊な自己核酸が、その後の自然免疫反応を増幅する～",
+      "titleZhTW": "發現細胞壓力強化先天免疫的新機制～因「核仁」異常而產生的特殊自體核酸，會放大後續的先天免疫反應～",
+      "levelRange": "估計：N3（啟發式，未校準）",
+      "levelDistribution": {
+        "N3": 3,
+        "N4": 2,
+        "N1": 2,
+        "N2": 2,
+        "N5": 1
+      },
+      "path": "articles/jst-press-20261217-d560f172.json",
+      "overallLevel": "N2",
+      "charCount": 601,
+      "publishedAt": "2026-12-17",
+      "rev": 4,
+      "topic": "science",
+      "audioStatus": "ready",
+      "textSha256": "ac857e7fd5af4fb0ba0979b616fd0f3f907feb1a32d0b1c41e36d8460e40521d",
+      "updatedAt": "2026-12-21T21:23:09.176Z"
+    },
+    {
+      "id": "jst-press-20261216-b209aa6a",
+      "title": "「表面だけ」でできた酸化物を創製～原子数個の原子膜が拓く新たな物質科学～",
+      "titleZhTW": "創造出「只有表面」的氧化物～由數個原子層構成的原子膜開拓新的物質科學～",
+      "levelRange": "估計：N2–N1（啟發式，未校準）",
+      "levelDistribution": {
+        "N3": 3,
+        "N2": 2,
+        "N4": 2,
+        "N1": 2,
+        "N5": 2
+      },
+      "path": "articles/jst-press-20261216-b209aa6a.json",
+      "overallLevel": "N1",
+      "charCount": 680,
+      "publishedAt": "2026-12-16",
+      "rev": 4,
+      "topic": "science",
+      "audioStatus": "ready",
+      "textSha256": "c030afeb0421589f5fcadabd2b6194099320ffbbcc9bac62c91bdfdf4c211c91",
+      "updatedAt": "2026-12-21T21:23:09.176Z"
+    },
+    {
+      "id": "jst-press-20261216-8c447818",
+      "title": "発症前から血液で変化するパーキンソン病のシグナルを検出することに成功～測定技術の違いを越えて 病気の変化を映す13種類のタンパク質を抽出～",
+      "titleZhTW": "成功偵測到發病前就會在血液中變化的帕金森氏症訊號～跨越測量技術的差異 萃取出反映疾病變化的13種蛋白質～",
+      "levelRange": "估計：N2–N1（啟發式，未校準）",
+      "levelDistribution": {
+        "N2": 2,
+        "N4": 2,
+        "N3": 3,
+        "N1": 2,
+        "N5": 2
+      },
+      "path": "articles/jst-press-20261216-8c447818.json",
+      "overallLevel": "N1",
+      "charCount": 501,
+      "publishedAt": "2026-12-16",
+      "rev": 4,
+      "topic": "science",
+      "audioStatus": "ready",
+      "textSha256": "d6eaa8895d1e9c488430b14039443952cb4595b4f10997f4893a95b014ac384a",
+      "updatedAt": "2026-12-21T21:23:09.176Z"
+    }
+  ],
+  "stage": "pre-audio"
+}

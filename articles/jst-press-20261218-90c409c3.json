@@ -1,0 +1,1839 @@
+{
+  "id": "jst-press-20261218-90c409c3",
+  "source": {
+    "name": "JST プレスリリース",
+    "url": "https://www.jst.go.jp/pr/announce/20261218-2/index.html",
+    "publishedAt": "2026-12-18"
+  },
+  "title": {
+    "ja": "細菌が自ら死滅してウイルスの感染拡大を防ぐ仕組みを解明～ウイルスRNAの検知によって細胞膜に穴を開ける構造体「Craspore」を発見～",
+    "ruby": "{細菌|さいきん}が{自|みずか}ら{死滅|しめつ}してウイルスの{感染|かんせん}{拡大|かくだい}を{防|ふせ}ぐ{仕組|しく}みを{解明|かいめい}～ウイルスRNAの{検知|けんち}によって{細胞|さいぼう}{膜|まく}に{穴|あな}を{開|あ}ける{構造|こうぞう}{体|たい}「Craspore」を{発見|はっけん}～",
+    "zhTW": "闡明細菌自我死亡以阻止病毒感染擴散的機制～發現因偵測到病毒RNA而在細胞膜上打洞的結構體「Craspore」～"
+  },
+  "audio": {
+    "guideUrl": "audio/jst-press-20261218-90c409c3.mp3",
+    "durationSec": 168,
+    "voice": "VOICEVOX:波音リツ",
+    "status": "ready",
+    "textSha256": "8b5a6ccfb4b5764ecbbe9a0f175ca8d1edaf07aa93021b93fa9192c139a4d9f4",
+    "params": {
+      "speakerId": 9,
+      "speedScale": 0.95,
+      "intonationScale": 0.9
+    },
+    "timings": [
+      {
+        "paragraphIndex": 0,
+        "startOffset": 0,
+        "endOffset": 61,
+        "startMs": 0,
+        "endMs": 9728
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 61,
+        "endOffset": 97,
+        "startMs": 9728,
+        "endMs": 16843
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 97,
+        "endOffset": 130,
+        "startMs": 16843,
+        "endMs": 24000
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 130,
+        "endOffset": 145,
+        "startMs": 24000,
+        "endMs": 26656
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 145,
+        "endOffset": 181,
+        "startMs": 26656,
+        "endMs": 32427
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 0,
+        "endOffset": 15,
+        "startMs": 32427,
+        "endMs": 34976
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 15,
+        "endOffset": 40,
+        "startMs": 34976,
+        "endMs": 39061
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 40,
+        "endOffset": 50,
+        "startMs": 39061,
+        "endMs": 40885
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 50,
+        "endOffset": 63,
+        "startMs": 40885,
+        "endMs": 43125
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 63,
+        "endOffset": 90,
+        "startMs": 43125,
+        "endMs": 47989
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 90,
+        "endOffset": 120,
+        "startMs": 47989,
+        "endMs": 53504
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 120,
+        "endOffset": 137,
+        "startMs": 53504,
+        "endMs": 56213
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 137,
+        "endOffset": 174,
+        "startMs": 56213,
+        "endMs": 62539
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 174,
+        "endOffset": 178,
+        "startMs": 62539,
+        "endMs": 63328
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 178,
+        "endOffset": 198,
+        "startMs": 63328,
+        "endMs": 66635
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 198,
+        "endOffset": 231,
+        "startMs": 66635,
+        "endMs": 70869
+      },
+      {
+        "paragraphIndex": 2,
+        "startOffset": 0,
+        "endOffset": 11,
+        "startMs": 70869,
+        "endMs": 72661
+      },
+      {
+        "paragraphIndex": 2,
+        "startOffset": 11,
+        "endOffset": 40,
+        "startMs": 72661,
+        "endMs": 77024
+      },
+      {
+        "paragraphIndex": 2,
+        "startOffset": 40,
+        "endOffset": 50,
+        "startMs": 77024,
+        "endMs": 79051
+      },
+      {
+        "paragraphIndex": 2,
+        "startOffset": 50,
+        "endOffset": 89,
+        "startMs": 79051,
+        "endMs": 85088
+      },
+      {
+        "paragraphIndex": 2,
+        "startOffset": 89,
+        "endOffset": 106,
+        "startMs": 85088,
+        "endMs": 87328
+      },
+      {
+        "paragraphIndex": 2,
+        "startOffset": 106,
+        "endOffset": 122,
+        "startMs": 87328,
+        "endMs": 90005
+      },
+      {
+        "paragraphIndex": 2,
+        "startOffset": 122,
+        "endOffset": 143,
+        "startMs": 90005,
+        "endMs": 93376
+      },
+      {
+        "paragraphIndex": 2,
+        "startOffset": 143,
+        "endOffset": 163,
+        "startMs": 93376,
+        "endMs": 96203
+      },
+      {
+        "paragraphIndex": 3,
+        "startOffset": 0,
+        "endOffset": 4,
+        "startMs": 96203,
+        "endMs": 96960
+      },
+      {
+        "paragraphIndex": 3,
+        "startOffset": 4,
+        "endOffset": 24,
+        "startMs": 96960,
+        "endMs": 100160
+      },
+      {
+        "paragraphIndex": 3,
+        "startOffset": 24,
+        "endOffset": 55,
+        "startMs": 100160,
+        "endMs": 106176
+      },
+      {
+        "paragraphIndex": 3,
+        "startOffset": 55,
+        "endOffset": 96,
+        "startMs": 106176,
+        "endMs": 113611
+      },
+      {
+        "paragraphIndex": 3,
+        "startOffset": 96,
+        "endOffset": 104,
+        "startMs": 113611,
+        "endMs": 114976
+      },
+      {
+        "paragraphIndex": 3,
+        "startOffset": 104,
+        "endOffset": 133,
+        "startMs": 114976,
+        "endMs": 119424
+      },
+      {
+        "paragraphIndex": 3,
+        "startOffset": 133,
+        "endOffset": 145,
+        "startMs": 119424,
+        "endMs": 121739
+      },
+      {
+        "paragraphIndex": 3,
+        "startOffset": 145,
+        "endOffset": 173,
+        "startMs": 121739,
+        "endMs": 125429
+      },
+      {
+        "paragraphIndex": 3,
+        "startOffset": 173,
+        "endOffset": 189,
+        "startMs": 125429,
+        "endMs": 127755
+      },
+      {
+        "paragraphIndex": 3,
+        "startOffset": 189,
+        "endOffset": 194,
+        "startMs": 127755,
+        "endMs": 128789
+      },
+      {
+        "paragraphIndex": 3,
+        "startOffset": 194,
+        "endOffset": 204,
+        "startMs": 128789,
+        "endMs": 130688
+      },
+      {
+        "paragraphIndex": 3,
+        "startOffset": 204,
+        "endOffset": 230,
+        "startMs": 130688,
+        "endMs": 134816
+      },
+      {
+        "paragraphIndex": 4,
+        "startOffset": 0,
+        "endOffset": 7,
+        "startMs": 134816,
+        "endMs": 136203
+      },
+      {
+        "paragraphIndex": 4,
+        "startOffset": 7,
+        "endOffset": 25,
+        "startMs": 136203,
+        "endMs": 139328
+      },
+      {
+        "paragraphIndex": 4,
+        "startOffset": 25,
+        "endOffset": 45,
+        "startMs": 139328,
+        "endMs": 142688
+      },
+      {
+        "paragraphIndex": 4,
+        "startOffset": 45,
+        "endOffset": 54,
+        "startMs": 142688,
+        "endMs": 144459
+      },
+      {
+        "paragraphIndex": 4,
+        "startOffset": 54,
+        "endOffset": 75,
+        "startMs": 144459,
+        "endMs": 147851
+      },
+      {
+        "paragraphIndex": 4,
+        "startOffset": 75,
+        "endOffset": 80,
+        "startMs": 147851,
+        "endMs": 148917
+      },
+      {
+        "paragraphIndex": 4,
+        "startOffset": 80,
+        "endOffset": 127,
+        "startMs": 148917,
+        "endMs": 156704
+      },
+      {
+        "paragraphIndex": 5,
+        "startOffset": 0,
+        "endOffset": 7,
+        "startMs": 156704,
+        "endMs": 158229
+      },
+      {
+        "paragraphIndex": 5,
+        "startOffset": 7,
+        "endOffset": 29,
+        "startMs": 158229,
+        "endMs": 163573
+      },
+      {
+        "paragraphIndex": 5,
+        "startOffset": 29,
+        "endOffset": 52,
+        "startMs": 163573,
+        "endMs": 167936
+      }
+    ],
+    "timingsSource": "voicevox-audio_query"
+  },
+  "paragraphs": [
+    {
+      "index": 0,
+      "ja": "東京科学大学（Science Tokyo）総合研究院免疫機構研究ユニットの加藤一希テニュアトラック准教授らの研究チームは、国立健康危機管理研究機構国立感染症研究所治療薬開発研究部氣駕恒太朗室長、千原康太郎研究員および海洋研究開発機構（JAMSTEC）と共同で、細菌がウイルスの感染を検知し、自らの細胞膜に穴を開けることで感染の拡大を防ぐ仕組みを明らかにしました。",
+      "furiganaSegments": [
+        {
+          "start": 0,
+          "end": 2,
+          "reading": "とうきょう"
+        },
+        {
+          "start": 2,
+          "end": 4,
+          "reading": "かがく"
+        },
+        {
+          "start": 4,
+          "end": 6,
+          "reading": "だいがく"
+        },
+        {
+          "start": 21,
+          "end": 23,
+          "reading": "そうごう"
+        },
+        {
+          "start": 23,
+          "end": 25,
+          "reading": "けんきゅう"
+        },
+        {
+          "start": 25,
+          "end": 26,
+          "reading": "いん"
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "reading": "めんえき"
+        },
+        {
+          "start": 28,
+          "end": 30,
+          "reading": "きこう"
+        },
+        {
+          "start": 30,
+          "end": 32,
+          "reading": "けんきゅう"
+        },
+        {
+          "start": 37,
+          "end": 39,
+          "reading": "かとう"
+        },
+        {
+          "start": 39,
+          "end": 41,
+          "reading": "かずき"
+        },
+        {
+          "start": 49,
+          "end": 50,
+          "reading": "じゅん"
+        },
+        {
+          "start": 50,
+          "end": 52,
+          "reading": "きょうじゅ"
+        },
+        {
+          "start": 54,
+          "end": 56,
+          "reading": "けんきゅう"
+        },
+        {
+          "start": 61,
+          "end": 63,
+          "reading": "こくりつ"
+        },
+        {
+          "start": 63,
+          "end": 65,
+          "reading": "けんこう"
+        },
+        {
+          "start": 65,
+          "end": 67,
+          "reading": "きき"
+        },
+        {
+          "start": 67,
+          "end": 69,
+          "reading": "かんり"
+        },
+        {
+          "start": 69,
+          "end": 71,
+          "reading": "けんきゅう"
+        },
+        {
+          "start": 71,
+          "end": 73,
+          "reading": "きこう"
+        },
+        {
+          "start": 73,
+          "end": 75,
+          "reading": "こくりつ"
+        },
+        {
+          "start": 75,
+          "end": 77,
+          "reading": "かんせん"
+        },
+        {
+          "start": 77,
+          "end": 78,
+          "reading": "しょう"
+        },
+        {
+          "start": 78,
+          "end": 81,
+          "reading": "けんきゅうじょ"
+        },
+        {
+          "start": 81,
+          "end": 83,
+          "reading": "ちりょう"
+        },
+        {
+          "start": 83,
+          "end": 84,
+          "reading": "やく"
+        },
+        {
+          "start": 84,
+          "end": 86,
+          "reading": "かいはつ"
+        },
+        {
+          "start": 86,
+          "end": 88,
+          "reading": "けんきゅう"
+        },
+        {
+          "start": 88,
+          "end": 89,
+          "reading": "ぶ"
+        },
+        {
+          "start": 90,
+          "end": 91,
+          "reading": "が"
+        },
+        {
+          "start": 91,
+          "end": 92,
+          "reading": "つね"
+        },
+        {
+          "start": 92,
+          "end": 94,
+          "reading": "たろう"
+        },
+        {
+          "start": 94,
+          "end": 96,
+          "reading": "しつちょう"
+        },
+        {
+          "start": 97,
+          "end": 99,
+          "reading": "ちはら"
+        },
+        {
+          "start": 99,
+          "end": 102,
+          "reading": "やすたろう"
+        },
+        {
+          "start": 102,
+          "end": 104,
+          "reading": "けんきゅう"
+        },
+        {
+          "start": 104,
+          "end": 105,
+          "reading": "いん"
+        },
+        {
+          "start": 108,
+          "end": 110,
+          "reading": "かいよう"
+        },
+        {
+          "start": 110,
+          "end": 112,
+          "reading": "けんきゅう"
+        },
+        {
+          "start": 112,
+          "end": 114,
+          "reading": "かいはつ"
+        },
+        {
+          "start": 114,
+          "end": 116,
+          "reading": "きこう"
+        },
+        {
+          "start": 126,
+          "end": 128,
+          "reading": "きょうどう"
+        },
+        {
+          "start": 130,
+          "end": 132,
+          "reading": "さいきん"
+        },
+        {
+          "start": 138,
+          "end": 140,
+          "reading": "かんせん"
+        },
+        {
+          "start": 141,
+          "end": 143,
+          "reading": "けんち"
+        },
+        {
+          "start": 145,
+          "end": 146,
+          "reading": "みずか"
+        },
+        {
+          "start": 148,
+          "end": 150,
+          "reading": "さいぼう"
+        },
+        {
+          "start": 150,
+          "end": 151,
+          "reading": "まく"
+        },
+        {
+          "start": 152,
+          "end": 153,
+          "reading": "あな"
+        },
+        {
+          "start": 154,
+          "end": 155,
+          "reading": "あ"
+        },
+        {
+          "start": 160,
+          "end": 162,
+          "reading": "かんせん"
+        },
+        {
+          "start": 163,
+          "end": 165,
+          "reading": "かくだい"
+        },
+        {
+          "start": 166,
+          "end": 167,
+          "reading": "ふせ"
+        },
+        {
+          "start": 168,
+          "end": 170,
+          "reading": "しく"
+        },
+        {
+          "start": 172,
+          "end": 173,
+          "reading": "あき"
+        }
+      ],
+      "sentences": [
+        {
+          "start": 0,
+          "end": 181,
+          "zhTW": "東京科學大學（Science Tokyo）綜合研究院免疫機構研究單元的加藤一希終身職軌（tenure-track）副教授等人的研究團隊，與國立健康危機管理研究機構國立感染症研究所治療藥開發研究部的氣駕恒太朗室長、千原康太郎研究員，以及海洋研究開發機構（JAMSTEC）共同合作，闡明了細菌偵測到病毒感染後，會在自身細胞膜上打洞，藉此防止感染擴散的機制。"
+        }
+      ],
+      "translationZhTW": "東京科學大學（Science Tokyo）綜合研究院免疫機構研究單元的加藤一希終身職軌（tenure-track）副教授等人的研究團隊，與國立健康危機管理研究機構國立感染症研究所治療藥開發研究部的氣駕恒太朗室長、千原康太郎研究員，以及海洋研究開發機構（JAMSTEC）共同合作，闡明了細菌偵測到病毒感染後，會在自身細胞膜上打洞，藉此防止感染擴散的機制。"
+    },
+    {
+      "index": 1,
+      "ja": "細菌にもウイルスは感染します。細菌に感染するウイルスはバクテリオファージ（以下、ファージ）と呼ばれ、細菌はこれに対抗するため、CRISPR-Casと呼ばれる免疫機構を備えています。中でもtype III-Eと呼ばれるCRISPR-Casは、ファージ由来のRNAを検知すると、タンパク質を切断する酵素（プロテアーゼ）を活性化するという特徴があります。しかし、タンパク質の切断後に細胞内で何が起こり、どのようにファージの増殖が抑えられるのかは分かっていませんでした。",
+      "furiganaSegments": [
+        {
+          "start": 0,
+          "end": 2,
+          "reading": "さいきん"
+        },
+        {
+          "start": 9,
+          "end": 11,
+          "reading": "かんせん"
+        },
+        {
+          "start": 15,
+          "end": 17,
+          "reading": "さいきん"
+        },
+        {
+          "start": 18,
+          "end": 20,
+          "reading": "かんせん"
+        },
+        {
+          "start": 37,
+          "end": 39,
+          "reading": "いか"
+        },
+        {
+          "start": 46,
+          "end": 47,
+          "reading": "よ"
+        },
+        {
+          "start": 50,
+          "end": 52,
+          "reading": "さいきん"
+        },
+        {
+          "start": 56,
+          "end": 58,
+          "reading": "たいこう"
+        },
+        {
+          "start": 74,
+          "end": 75,
+          "reading": "よ"
+        },
+        {
+          "start": 78,
+          "end": 80,
+          "reading": "めんえき"
+        },
+        {
+          "start": 80,
+          "end": 82,
+          "reading": "きこう"
+        },
+        {
+          "start": 83,
+          "end": 84,
+          "reading": "そな"
+        },
+        {
+          "start": 90,
+          "end": 91,
+          "reading": "なか"
+        },
+        {
+          "start": 104,
+          "end": 105,
+          "reading": "よ"
+        },
+        {
+          "start": 124,
+          "end": 126,
+          "reading": "ゆらい"
+        },
+        {
+          "start": 131,
+          "end": 133,
+          "reading": "けんち"
+        },
+        {
+          "start": 141,
+          "end": 142,
+          "reading": "しつ"
+        },
+        {
+          "start": 143,
+          "end": 145,
+          "reading": "せつだん"
+        },
+        {
+          "start": 147,
+          "end": 149,
+          "reading": "こうそ"
+        },
+        {
+          "start": 158,
+          "end": 160,
+          "reading": "かっせい"
+        },
+        {
+          "start": 160,
+          "end": 161,
+          "reading": "か"
+        },
+        {
+          "start": 166,
+          "end": 168,
+          "reading": "とくちょう"
+        },
+        {
+          "start": 182,
+          "end": 183,
+          "reading": "しつ"
+        },
+        {
+          "start": 184,
+          "end": 186,
+          "reading": "せつだん"
+        },
+        {
+          "start": 186,
+          "end": 187,
+          "reading": "ご"
+        },
+        {
+          "start": 188,
+          "end": 190,
+          "reading": "さいぼう"
+        },
+        {
+          "start": 190,
+          "end": 191,
+          "reading": "ない"
+        },
+        {
+          "start": 192,
+          "end": 193,
+          "reading": "なに"
+        },
+        {
+          "start": 194,
+          "end": 195,
+          "reading": "お"
+        },
+        {
+          "start": 208,
+          "end": 210,
+          "reading": "ぞうしょく"
+        },
+        {
+          "start": 211,
+          "end": 212,
+          "reading": "おさ"
+        },
+        {
+          "start": 219,
+          "end": 220,
+          "reading": "わ"
+        }
+      ],
+      "sentences": [
+        {
+          "start": 0,
+          "end": 15,
+          "zhTW": "細菌也會被病毒感染。"
+        },
+        {
+          "start": 15,
+          "end": 90,
+          "zhTW": "感染細菌的病毒稱為噬菌體（以下簡稱噬菌體），細菌為了對抗噬菌體，具備名為CRISPR-Cas的免疫機制。"
+        },
+        {
+          "start": 90,
+          "end": 174,
+          "zhTW": "其中名為type III-E的CRISPR-Cas，具有一項特徵：一旦偵測到來自噬菌體的RNA，就會活化能切斷蛋白質的酵素（蛋白酶）。"
+        },
+        {
+          "start": 174,
+          "end": 231,
+          "zhTW": "然而，蛋白質被切斷後細胞內會發生什麼事，以及噬菌體的增殖是如何被抑制的，過去並不清楚。"
+        }
+      ],
+      "translationZhTW": "細菌也會被病毒感染。感染細菌的病毒稱為噬菌體（以下簡稱噬菌體），細菌為了對抗噬菌體，具備名為CRISPR-Cas的免疫機制。其中名為type III-E的CRISPR-Cas，具有一項特徵：一旦偵測到來自噬菌體的RNA，就會活化能切斷蛋白質的酵素（蛋白酶）。然而，蛋白質被切斷後細胞內會發生什麼事，以及噬菌體的增殖是如何被抑制的，過去並不清楚。"
+    },
+    {
+      "index": 2,
+      "ja": "そこで研究グループは、ゲノムデータベースから未知のtype III-Eを探索し、ある硫酸還元細菌に、動物の細胞膜に穴を開ける毒素とよく似たタンパク質が存在することを発見しました。このたんぱく質をCahLと名付け、試験管内で反応を再現したところ、ファージ由来のRNAが存在する場合にのみ、CahLが切断されることが分かりました。",
+      "furiganaSegments": [
+        {
+          "start": 3,
+          "end": 5,
+          "reading": "けんきゅう"
+        },
+        {
+          "start": 22,
+          "end": 24,
+          "reading": "みち"
+        },
+        {
+          "start": 36,
+          "end": 38,
+          "reading": "たんさく"
+        },
+        {
+          "start": 42,
+          "end": 44,
+          "reading": "りゅうさん"
+        },
+        {
+          "start": 44,
+          "end": 46,
+          "reading": "かんげん"
+        },
+        {
+          "start": 46,
+          "end": 48,
+          "reading": "さいきん"
+        },
+        {
+          "start": 50,
+          "end": 52,
+          "reading": "どうぶつ"
+        },
+        {
+          "start": 53,
+          "end": 55,
+          "reading": "さいぼう"
+        },
+        {
+          "start": 55,
+          "end": 56,
+          "reading": "まく"
+        },
+        {
+          "start": 57,
+          "end": 58,
+          "reading": "あな"
+        },
+        {
+          "start": 59,
+          "end": 60,
+          "reading": "あ"
+        },
+        {
+          "start": 62,
+          "end": 64,
+          "reading": "どくそ"
+        },
+        {
+          "start": 67,
+          "end": 68,
+          "reading": "に"
+        },
+        {
+          "start": 73,
+          "end": 74,
+          "reading": "しつ"
+        },
+        {
+          "start": 75,
+          "end": 77,
+          "reading": "そんざい"
+        },
+        {
+          "start": 82,
+          "end": 84,
+          "reading": "はっけん"
+        },
+        {
+          "start": 95,
+          "end": 96,
+          "reading": "しつ"
+        },
+        {
+          "start": 102,
+          "end": 104,
+          "reading": "なづ"
+        },
+        {
+          "start": 106,
+          "end": 109,
+          "reading": "しけんかん"
+        },
+        {
+          "start": 109,
+          "end": 110,
+          "reading": "ない"
+        },
+        {
+          "start": 111,
+          "end": 113,
+          "reading": "はんのう"
+        },
+        {
+          "start": 114,
+          "end": 116,
+          "reading": "さいげん"
+        },
+        {
+          "start": 126,
+          "end": 128,
+          "reading": "ゆらい"
+        },
+        {
+          "start": 133,
+          "end": 135,
+          "reading": "そんざい"
+        },
+        {
+          "start": 137,
+          "end": 139,
+          "reading": "ばあい"
+        },
+        {
+          "start": 148,
+          "end": 150,
+          "reading": "せつだん"
+        },
+        {
+          "start": 156,
+          "end": 157,
+          "reading": "わ"
+        }
+      ],
+      "sentences": [
+        {
+          "start": 0,
+          "end": 89,
+          "zhTW": "因此研究團隊從基因體資料庫中搜尋未知的type III-E，發現某種硫酸鹽還原菌帶有與在動物細胞膜上打洞的毒素非常相似的蛋白質。"
+        },
+        {
+          "start": 89,
+          "end": 163,
+          "zhTW": "研究團隊將這種蛋白質命名為CahL，並在試管內重現反應，結果發現只有在存在來自噬菌體的RNA時，CahL才會被切斷。"
+        }
+      ],
+      "translationZhTW": "因此研究團隊從基因體資料庫中搜尋未知的type III-E，發現某種硫酸鹽還原菌帶有與在動物細胞膜上打洞的毒素非常相似的蛋白質。研究團隊將這種蛋白質命名為CahL，並在試管內重現反應，結果發現只有在存在來自噬菌體的RNA時，CahL才會被切斷。"
+    },
+    {
+      "index": 3,
+      "ja": "さらに、クライオ電子顕微鏡を用いて解析した結果、切断されたCahLが18～21個集まって環状の構造体を形成し、細胞膜に直径約20nm（ナノメートル）の大きな穴を開けることが明らかになりました。研究グループは、この構造体をCraspore（クラスポア）と名付けました。大腸菌を用いた実験では、ファージに感染した細菌がCrasporeによって死滅し、ファージの増殖が抑えられました。その結果、感染の拡大が防がれ、細菌集団全体としては生き延びることが確認されました。",
+      "furiganaSegments": [
+        {
+          "start": 8,
+          "end": 10,
+          "reading": "でんし"
+        },
+        {
+          "start": 10,
+          "end": 13,
+          "reading": "けんびきょう"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "reading": "もち"
+        },
+        {
+          "start": 17,
+          "end": 19,
+          "reading": "かいせき"
+        },
+        {
+          "start": 21,
+          "end": 23,
+          "reading": "けっか"
+        },
+        {
+          "start": 24,
+          "end": 26,
+          "reading": "せつだん"
+        },
+        {
+          "start": 39,
+          "end": 40,
+          "reading": "こ"
+        },
+        {
+          "start": 40,
+          "end": 41,
+          "reading": "あつ"
+        },
+        {
+          "start": 44,
+          "end": 46,
+          "reading": "かんじょう"
+        },
+        {
+          "start": 47,
+          "end": 49,
+          "reading": "こうぞう"
+        },
+        {
+          "start": 49,
+          "end": 50,
+          "reading": "たい"
+        },
+        {
+          "start": 51,
+          "end": 53,
+          "reading": "けいせい"
+        },
+        {
+          "start": 55,
+          "end": 57,
+          "reading": "さいぼう"
+        },
+        {
+          "start": 57,
+          "end": 58,
+          "reading": "まく"
+        },
+        {
+          "start": 59,
+          "end": 61,
+          "reading": "ちょっけい"
+        },
+        {
+          "start": 61,
+          "end": 62,
+          "reading": "やく"
+        },
+        {
+          "start": 75,
+          "end": 76,
+          "reading": "おお"
+        },
+        {
+          "start": 78,
+          "end": 79,
+          "reading": "あな"
+        },
+        {
+          "start": 80,
+          "end": 81,
+          "reading": "あ"
+        },
+        {
+          "start": 86,
+          "end": 87,
+          "reading": "あき"
+        },
+        {
+          "start": 96,
+          "end": 98,
+          "reading": "けんきゅう"
+        },
+        {
+          "start": 106,
+          "end": 108,
+          "reading": "こうぞう"
+        },
+        {
+          "start": 108,
+          "end": 109,
+          "reading": "たい"
+        },
+        {
+          "start": 126,
+          "end": 128,
+          "reading": "なづ"
+        },
+        {
+          "start": 133,
+          "end": 136,
+          "reading": "だいちょうきん"
+        },
+        {
+          "start": 137,
+          "end": 138,
+          "reading": "もち"
+        },
+        {
+          "start": 140,
+          "end": 142,
+          "reading": "じっけん"
+        },
+        {
+          "start": 150,
+          "end": 152,
+          "reading": "かんせん"
+        },
+        {
+          "start": 154,
+          "end": 156,
+          "reading": "さいきん"
+        },
+        {
+          "start": 169,
+          "end": 171,
+          "reading": "しめつ"
+        },
+        {
+          "start": 178,
+          "end": 180,
+          "reading": "ぞうしょく"
+        },
+        {
+          "start": 181,
+          "end": 182,
+          "reading": "おさ"
+        },
+        {
+          "start": 191,
+          "end": 193,
+          "reading": "けっか"
+        },
+        {
+          "start": 194,
+          "end": 196,
+          "reading": "かんせん"
+        },
+        {
+          "start": 197,
+          "end": 199,
+          "reading": "かくだい"
+        },
+        {
+          "start": 200,
+          "end": 201,
+          "reading": "ふせ"
+        },
+        {
+          "start": 204,
+          "end": 206,
+          "reading": "さいきん"
+        },
+        {
+          "start": 206,
+          "end": 208,
+          "reading": "しゅうだん"
+        },
+        {
+          "start": 208,
+          "end": 210,
+          "reading": "ぜんたい"
+        },
+        {
+          "start": 214,
+          "end": 215,
+          "reading": "い"
+        },
+        {
+          "start": 216,
+          "end": 217,
+          "reading": "の"
+        },
+        {
+          "start": 222,
+          "end": 224,
+          "reading": "かくにん"
+        }
+      ],
+      "sentences": [
+        {
+          "start": 0,
+          "end": 96,
+          "zhTW": "此外，利用低溫電子顯微鏡進行分析的結果顯示，被切斷的CahL會由18至21個聚集形成環狀結構體，在細胞膜上打出直徑約20nm（奈米）的大洞。"
+        },
+        {
+          "start": 96,
+          "end": 133,
+          "zhTW": "研究團隊將這種結構體命名為Craspore。"
+        },
+        {
+          "start": 133,
+          "end": 189,
+          "zhTW": "在使用大腸桿菌的實驗中，被噬菌體感染的細菌會因Craspore而死亡，噬菌體的增殖因此受到抑制。"
+        },
+        {
+          "start": 189,
+          "end": 230,
+          "zhTW": "結果感染擴散得以避免，並確認細菌族群整體得以存活。"
+        }
+      ],
+      "translationZhTW": "此外，利用低溫電子顯微鏡進行分析的結果顯示，被切斷的CahL會由18至21個聚集形成環狀結構體，在細胞膜上打出直徑約20nm（奈米）的大洞。研究團隊將這種結構體命名為Craspore。在使用大腸桿菌的實驗中，被噬菌體感染的細菌會因Craspore而死亡，噬菌體的增殖因此受到抑制。結果感染擴散得以避免，並確認細菌族群整體得以存活。"
+    },
+    {
+      "index": 4,
+      "ja": "本研究により、細菌がファージ由来のRNAを検知し、自らの細胞膜に穴を開けて死滅することで、感染の拡大を防ぎ、細菌集団を守る仕組みが明らかになりました。本成果は、特定のRNAを持つ細菌や細胞を選択的に死滅させる新たな技術の開発につながることが期待されます。",
+      "furiganaSegments": [
+        {
+          "start": 0,
+          "end": 1,
+          "reading": "ほん"
+        },
+        {
+          "start": 1,
+          "end": 3,
+          "reading": "けんきゅう"
+        },
+        {
+          "start": 7,
+          "end": 9,
+          "reading": "さいきん"
+        },
+        {
+          "start": 14,
+          "end": 16,
+          "reading": "ゆらい"
+        },
+        {
+          "start": 21,
+          "end": 23,
+          "reading": "けんち"
+        },
+        {
+          "start": 25,
+          "end": 26,
+          "reading": "みずか"
+        },
+        {
+          "start": 28,
+          "end": 30,
+          "reading": "さいぼう"
+        },
+        {
+          "start": 30,
+          "end": 31,
+          "reading": "まく"
+        },
+        {
+          "start": 32,
+          "end": 33,
+          "reading": "あな"
+        },
+        {
+          "start": 34,
+          "end": 35,
+          "reading": "あ"
+        },
+        {
+          "start": 37,
+          "end": 39,
+          "reading": "しめつ"
+        },
+        {
+          "start": 45,
+          "end": 47,
+          "reading": "かんせん"
+        },
+        {
+          "start": 48,
+          "end": 50,
+          "reading": "かくだい"
+        },
+        {
+          "start": 51,
+          "end": 52,
+          "reading": "ふせ"
+        },
+        {
+          "start": 54,
+          "end": 56,
+          "reading": "さいきん"
+        },
+        {
+          "start": 56,
+          "end": 58,
+          "reading": "しゅうだん"
+        },
+        {
+          "start": 59,
+          "end": 60,
+          "reading": "まも"
+        },
+        {
+          "start": 61,
+          "end": 63,
+          "reading": "しく"
+        },
+        {
+          "start": 65,
+          "end": 66,
+          "reading": "あき"
+        },
+        {
+          "start": 75,
+          "end": 76,
+          "reading": "ほん"
+        },
+        {
+          "start": 76,
+          "end": 78,
+          "reading": "せいか"
+        },
+        {
+          "start": 80,
+          "end": 82,
+          "reading": "とくてい"
+        },
+        {
+          "start": 87,
+          "end": 88,
+          "reading": "も"
+        },
+        {
+          "start": 89,
+          "end": 91,
+          "reading": "さいきん"
+        },
+        {
+          "start": 92,
+          "end": 94,
+          "reading": "さいぼう"
+        },
+        {
+          "start": 95,
+          "end": 97,
+          "reading": "せんたく"
+        },
+        {
+          "start": 97,
+          "end": 98,
+          "reading": "てき"
+        },
+        {
+          "start": 99,
+          "end": 101,
+          "reading": "しめつ"
+        },
+        {
+          "start": 104,
+          "end": 105,
+          "reading": "あら"
+        },
+        {
+          "start": 107,
+          "end": 109,
+          "reading": "ぎじゅつ"
+        },
+        {
+          "start": 110,
+          "end": 112,
+          "reading": "かいはつ"
+        },
+        {
+          "start": 120,
+          "end": 122,
+          "reading": "きたい"
+        }
+      ],
+      "sentences": [
+        {
+          "start": 0,
+          "end": 75,
+          "zhTW": "透過本研究，闡明了細菌偵測到來自噬菌體的RNA後，會在自身細胞膜上打洞而死亡，藉此防止感染擴散、保護細菌族群的機制。"
+        },
+        {
+          "start": 75,
+          "end": 127,
+          "zhTW": "本成果有望促成可選擇性消滅帶有特定RNA之細菌或細胞的新技術開發。"
+        }
+      ],
+      "translationZhTW": "透過本研究，闡明了細菌偵測到來自噬菌體的RNA後，會在自身細胞膜上打洞而死亡，藉此防止感染擴散、保護細菌族群的機制。本成果有望促成可選擇性消滅帶有特定RNA之細菌或細胞的新技術開發。"
+    },
+    {
+      "index": 5,
+      "ja": "本研究成果は、2026年12月17日（米国東部時間）付で、国際学術誌「Science」に掲載されました。",
+      "furiganaSegments": [
+        {
+          "start": 0,
+          "end": 1,
+          "reading": "ほん"
+        },
+        {
+          "start": 1,
+          "end": 3,
+          "reading": "けんきゅう"
+        },
+        {
+          "start": 3,
+          "end": 5,
+          "reading": "せいか"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "reading": "ねん"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "reading": "つき"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "reading": "にち"
+        },
+        {
+          "start": 19,
+          "end": 21,
+          "reading": "べいこく"
+        },
+        {
+          "start": 21,
+          "end": 23,
+          "reading": "とうぶ"
+        },
+        {
+          "start": 23,
+          "end": 25,
+          "reading": "じかん"
+        },
+        {
+          "start": 26,
+          "end": 27,
+          "reading": "づけ"
+        },
+        {
+          "start": 29,
+          "end": 31,
+          "reading": "こくさい"
+        },
+        {
+          "start": 31,
+          "end": 33,
+          "reading": "がくじゅつ"
+        },
+        {
+          "start": 33,
+          "end": 34,
+          "reading": "し"
+        },
+        {
+          "start": 44,
+          "end": 46,
+          "reading": "けいさい"
+        }
+      ],
+      "sentences": [
+        {
+          "start": 0,
+          "end": 52,
+          "zhTW": "本研究成果已於2026年12月17日（美國東部時間）刊登於國際學術期刊《Science》。"
+        }
+      ],
+      "translationZhTW": "本研究成果已於2026年12月17日（美國東部時間）刊登於國際學術期刊《Science》。"
+    }
+  ],
+  "vocabHighlights": [
+    {
+      "term": "科学",
+      "lemma": "科学",
+      "reading": "かがく",
+      "jlpt": "N4",
+      "colorToken": "jlpt-n4",
+      "paragraphIndex": 0,
+      "startOffset": 2,
+      "endOffset": 4,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "科學",
+          "examples": [],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "自然や社会の仕組みを研究する学問。",
+          "examplesJa": [],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "総合",
+      "lemma": "総合",
+      "reading": "そうごう",
+      "jlpt": "N2",
+      "colorToken": "jlpt-n2",
+      "paragraphIndex": 0,
+      "startOffset": 21,
+      "endOffset": 23,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞／可接する",
+          "meaning": "綜合",
+          "examples": [],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞／可接する",
+          "definitionJa": "いくつかのものを一つにまとめること。",
+          "examplesJa": [],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "研究",
+      "lemma": "研究",
+      "reading": "けんきゅう",
+      "jlpt": "N4",
+      "colorToken": "jlpt-n4",
+      "paragraphIndex": 0,
+      "startOffset": 23,
+      "endOffset": 25,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞／可接する",
+          "meaning": "研究",
+          "examples": [
+            {
+              "ja": "環境問題を研究しています。",
+              "zh": "我在研究環境問題。"
+            }
+          ],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞／可接する",
+          "definitionJa": "物事を深く調べて明らかにすること。",
+          "examplesJa": [
+            "大学で研究を続ける。"
+          ],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "免疫",
+      "lemma": "免疫",
+      "reading": "めんえき",
+      "jlpt": "N1",
+      "colorToken": "jlpt-n1",
+      "paragraphIndex": 0,
+      "startOffset": 26,
+      "endOffset": 28,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "免疫",
+          "examples": [],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "病気にかかりにくくする体の働き。",
+          "examplesJa": [],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "機構",
+      "lemma": "機構",
+      "reading": "きこう",
+      "jlpt": "N1",
+      "colorToken": "jlpt-n1",
+      "paragraphIndex": 0,
+      "startOffset": 28,
+      "endOffset": 30,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "機構；機制",
+          "examples": [],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "全体を動かす仕組みや組織。",
+          "examplesJa": [],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "教授",
+      "lemma": "教授",
+      "reading": "きょうじゅ",
+      "jlpt": "N2",
+      "colorToken": "jlpt-n2",
+      "paragraphIndex": 0,
+      "startOffset": 50,
+      "endOffset": 52,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "教授",
+          "examples": [],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "大学などで研究や教育をする職の人。",
+          "examplesJa": [],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "開発",
+      "lemma": "開発",
+      "reading": "かいはつ",
+      "jlpt": "N3",
+      "colorToken": "jlpt-n3",
+      "paragraphIndex": 0,
+      "startOffset": 84,
+      "endOffset": 86,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞／可接する",
+          "meaning": "開發；研發",
+          "examples": [],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞／可接する",
+          "definitionJa": "新しい物や技術を作り出すこと。",
+          "examplesJa": [],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "ウイルス",
+      "lemma": "ウイルス",
+      "reading": "ういるす",
+      "jlpt": "N3",
+      "colorToken": "jlpt-n3",
+      "paragraphIndex": 0,
+      "startOffset": 133,
+      "endOffset": 137,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "病毒",
+          "examples": [],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "生き物の細胞に入って増える、非常に小さなもの。",
+          "examplesJa": [],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "穴",
+      "lemma": "穴",
+      "reading": "あな",
+      "jlpt": "N3",
+      "colorToken": "jlpt-n3",
+      "paragraphIndex": 0,
+      "startOffset": 152,
+      "endOffset": 153,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "洞；孔",
+          "examples": [],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "物の表面にあいているくぼみや突き抜けた所。",
+          "examplesJa": [],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "分かっていませんでした",
+      "lemma": "分かる",
+      "reading": "わかる",
+      "jlpt": "N5",
+      "colorToken": "jlpt-n5",
+      "paragraphIndex": 1,
+      "startOffset": 219,
+      "endOffset": 230,
+      "dictionary": {
+        "zhTW": {
+          "pos": "五段動詞",
+          "meaning": "懂；明白",
+          "examples": [],
+          "conjugations": {
+            "辭書形": "分かる",
+            "ます形": "分かります",
+            "ない形": "分からない",
+            "て形": "分かって",
+            "た形": "分かった",
+            "ば形": "分かれば",
+            "可能形": "分かれる",
+            "受身形": "分かられる",
+            "使役形": "分からせる",
+            "意志形": "分かろう"
+          }
+        },
+        "ja": {
+          "pos": "五段動詞",
+          "definitionJa": "意味や内容が理解できる。",
+          "examplesJa": [],
+          "conjugations": {
+            "辭書形": "分かる",
+            "ます形": "分かります",
+            "ない形": "分からない",
+            "て形": "分かって",
+            "た形": "分かった",
+            "ば形": "分かれば",
+            "可能形": "分かれる",
+            "受身形": "分かられる",
+            "使役形": "分からせる",
+            "意志形": "分かろう"
+          }
+        }
+      }
+    },
+    {
+      "term": "時間",
+      "lemma": "時間",
+      "reading": "じかん",
+      "jlpt": "N5",
+      "colorToken": "jlpt-n5",
+      "paragraphIndex": 5,
+      "startOffset": 23,
+      "endOffset": 25,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "時間",
+          "examples": [
+            {
+              "ja": "時間がありません。",
+              "zh": "沒有時間。"
+            }
+          ],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "時の長さ。",
+          "examplesJa": [
+            "待ち時間が長い。"
+          ],
+          "conjugations": {}
+        }
+      }
+    }
+  ],
+  "grammarNotes": [
+    {
+      "id": "te-iru",
+      "pattern": "〜ている",
+      "jlpt": "N5",
+      "connection": "動詞て形＋いる",
+      "zhTW": "表示動作正在進行，或結果／狀態持續。",
+      "ja": "動作の継続や状態の継続を表す。",
+      "example": {
+        "ja": "本を読んでいます。",
+        "zh": "我正在讀書。"
+      },
+      "paragraphIndex": 1,
+      "startOffset": 85,
+      "endOffset": 89,
+      "matchedText": "ています"
+    },
+    {
+      "id": "to-iu",
+      "pattern": "〜という",
+      "jlpt": "N3",
+      "connection": "普通形／名詞＋という＋名詞",
+      "zhTW": "用來說明名詞的內容，「～這樣的…」。",
+      "ja": "後ろの名詞の内容を説明する。",
+      "example": {
+        "ja": "雨が降るという予報です。",
+        "zh": "預報說會下雨。"
+      },
+      "paragraphIndex": 1,
+      "startOffset": 163,
+      "endOffset": 166,
+      "matchedText": "という"
+    }
+  ],
+  "summary": {
+    "zhTW": [
+      "東京科學大學（Science Tokyo）綜合研究院免疫機構研究單元的加藤一希終身職軌（tenure-track）副教授等人的研究團隊，與國立健康危機管理研究機構國立感染症研究所治療藥開發研究部的氣駕恒太朗室長、千原康太郎研究員，以及海洋研究開發機構（JAMSTEC）共同合作，闡明了細菌偵測到病毒感染後，會在自身細胞膜上打洞，藉此防止感染擴散的機制。",
+      "細菌也會被病毒感染。",
+      "感染細菌的病毒稱為噬菌體（以下簡稱噬菌體），細菌為了對抗噬菌體，具備名為CRISPR-Cas的免疫機制。"
+    ],
+    "ja": [
+      "東京科学大学（Science Tokyo）総合研究院免疫機構研究ユニットの加藤一希テニュアトラック准教授らの研究チームは、国立健康危機管理研究機構国立感染症研究所治療薬開発研究部氣駕恒太朗室長、千原康太郎研究員および海洋研究開発機構（JAMSTEC）と共同で、細菌がウイルスの感染を検知し、自らの細胞膜に穴を開けることで感染の拡大を防ぐ仕組みを明らかにしました。",
+      "細菌にもウイルスは感染します。",
+      "細菌に感染するウイルスはバクテリオファージ（以下、ファージ）と呼ばれ、細菌はこれに対抗するため、CRISPR-Casと呼ばれる免疫機構を備えています。"
+    ]
+  },
+  "translation": {
+    "fullZhTW": "東京科學大學（Science Tokyo）綜合研究院免疫機構研究單元的加藤一希終身職軌（tenure-track）副教授等人的研究團隊，與國立健康危機管理研究機構國立感染症研究所治療藥開發研究部的氣駕恒太朗室長、千原康太郎研究員，以及海洋研究開發機構（JAMSTEC）共同合作，闡明了細菌偵測到病毒感染後，會在自身細胞膜上打洞，藉此防止感染擴散的機制。\n細菌也會被病毒感染。感染細菌的病毒稱為噬菌體（以下簡稱噬菌體），細菌為了對抗噬菌體，具備名為CRISPR-Cas的免疫機制。其中名為type III-E的CRISPR-Cas，具有一項特徵：一旦偵測到來自噬菌體的RNA，就會活化能切斷蛋白質的酵素（蛋白酶）。然而，蛋白質被切斷後細胞內會發生什麼事，以及噬菌體的增殖是如何被抑制的，過去並不清楚。\n因此研究團隊從基因體資料庫中搜尋未知的type III-E，發現某種硫酸鹽還原菌帶有與在動物細胞膜上打洞的毒素非常相似的蛋白質。研究團隊將這種蛋白質命名為CahL，並在試管內重現反應，結果發現只有在存在來自噬菌體的RNA時，CahL才會被切斷。\n此外，利用低溫電子顯微鏡進行分析的結果顯示，被切斷的CahL會由18至21個聚集形成環狀結構體，在細胞膜上打出直徑約20nm（奈米）的大洞。研究團隊將這種結構體命名為Craspore。在使用大腸桿菌的實驗中，被噬菌體感染的細菌會因Craspore而死亡，噬菌體的增殖因此受到抑制。結果感染擴散得以避免，並確認細菌族群整體得以存活。\n透過本研究，闡明了細菌偵測到來自噬菌體的RNA後，會在自身細胞膜上打洞而死亡，藉此防止感染擴散、保護細菌族群的機制。本成果有望促成可選擇性消滅帶有特定RNA之細菌或細胞的新技術開發。\n本研究成果已於2026年12月17日（美國東部時間）刊登於國際學術期刊《Science》。",
+    "allowSelectionTranslate": true
+  },
+  "translationStatus": "ready"
+}

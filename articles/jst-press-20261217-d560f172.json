@@ -1,0 +1,1168 @@
+{
+  "id": "jst-press-20261217-d560f172",
+  "source": {
+    "name": "JST プレスリリース",
+    "url": "https://www.jst.go.jp/pr/announce/20261217/index.html",
+    "publishedAt": "2026-12-17"
+  },
+  "title": {
+    "ja": "細胞のストレスが自然免疫を強める新たな仕組みを発見～「核小体」の異常によって生じる特殊な自己核酸が、その後の自然免疫反応を増幅する～",
+    "ruby": "{細胞|さいぼう}のストレスが{自然|しぜん}{免疫|めんえき}を{強|つよ}める{新|あら}たな{仕組|しく}みを{発見|はっけん}～「{核|かく}{小体|こてい}」の{異常|いじょう}によって{生|しょう}じる{特殊|とくしゅ}な{自己|じこ}{核酸|かくさん}が、その{後|ご}の{自然|しぜん}{免疫|めんえき}{反応|はんのう}を{増幅|ぞうふく}する～",
+    "zhTW": "發現細胞壓力強化先天免疫的新機制～因「核仁」異常而產生的特殊自體核酸，會放大後續的先天免疫反應～"
+  },
+  "audio": {
+    "guideUrl": "audio/jst-press-20261217-d560f172.mp3",
+    "durationSec": 103.8,
+    "voice": "VOICEVOX:波音リツ",
+    "status": "ready",
+    "textSha256": "ac857e7fd5af4fb0ba0979b616fd0f3f907feb1a32d0b1c41e36d8460e40521d",
+    "params": {
+      "speakerId": 9,
+      "speedScale": 0.95,
+      "intonationScale": 0.9
+    },
+    "timings": [
+      {
+        "paragraphIndex": 0,
+        "startOffset": 0,
+        "endOffset": 26,
+        "startMs": 0,
+        "endMs": 5621
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 26,
+        "endOffset": 42,
+        "startMs": 5621,
+        "endMs": 8533
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 42,
+        "endOffset": 63,
+        "startMs": 8533,
+        "endMs": 12939
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 63,
+        "endOffset": 94,
+        "startMs": 12939,
+        "endMs": 17739
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 0,
+        "endOffset": 35,
+        "startMs": 17739,
+        "endMs": 23648
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 35,
+        "endOffset": 67,
+        "startMs": 23648,
+        "endMs": 28896
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 67,
+        "endOffset": 80,
+        "startMs": 28896,
+        "endMs": 31019
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 80,
+        "endOffset": 88,
+        "startMs": 31019,
+        "endMs": 32384
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 88,
+        "endOffset": 102,
+        "startMs": 32384,
+        "endMs": 34592
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 102,
+        "endOffset": 153,
+        "startMs": 34592,
+        "endMs": 44021
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 153,
+        "endOffset": 184,
+        "startMs": 44021,
+        "endMs": 49280
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 184,
+        "endOffset": 201,
+        "startMs": 49280,
+        "endMs": 52053
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 201,
+        "endOffset": 224,
+        "startMs": 52053,
+        "endMs": 55541
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 224,
+        "endOffset": 255,
+        "startMs": 55541,
+        "endMs": 60171
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 255,
+        "endOffset": 282,
+        "startMs": 60171,
+        "endMs": 65088
+      },
+      {
+        "paragraphIndex": 2,
+        "startOffset": 0,
+        "endOffset": 4,
+        "startMs": 65088,
+        "endMs": 65845
+      },
+      {
+        "paragraphIndex": 2,
+        "startOffset": 4,
+        "endOffset": 15,
+        "startMs": 65845,
+        "endMs": 67680
+      },
+      {
+        "paragraphIndex": 2,
+        "startOffset": 15,
+        "endOffset": 59,
+        "startMs": 67680,
+        "endMs": 76000
+      },
+      {
+        "paragraphIndex": 2,
+        "startOffset": 59,
+        "endOffset": 97,
+        "startMs": 76000,
+        "endMs": 82955
+      },
+      {
+        "paragraphIndex": 2,
+        "startOffset": 97,
+        "endOffset": 114,
+        "startMs": 82955,
+        "endMs": 85803
+      },
+      {
+        "paragraphIndex": 2,
+        "startOffset": 114,
+        "endOffset": 157,
+        "startMs": 85803,
+        "endMs": 92149
+      },
+      {
+        "paragraphIndex": 3,
+        "startOffset": 0,
+        "endOffset": 7,
+        "startMs": 92149,
+        "endMs": 93675
+      },
+      {
+        "paragraphIndex": 3,
+        "startOffset": 7,
+        "endOffset": 68,
+        "startMs": 93675,
+        "endMs": 103755
+      }
+    ],
+    "timingsSource": "voicevox-audio_query"
+  },
+  "paragraphs": [
+    {
+      "index": 0,
+      "ja": "熊本大学大学院生命科学研究部免疫学講座の髙島謙助教、押海裕之教授らの研究グループは、細胞の核の中にある「核小体」の機能低下が、その後の自然免疫応答を増強する新たな仕組みを明らかにしました。",
+      "furiganaSegments": [
+        {
+          "start": 0,
+          "end": 4,
+          "reading": "くまもとだいがく"
+        },
+        {
+          "start": 4,
+          "end": 7,
+          "reading": "だいがくいん"
+        },
+        {
+          "start": 7,
+          "end": 9,
+          "reading": "せいめい"
+        },
+        {
+          "start": 9,
+          "end": 11,
+          "reading": "かがく"
+        },
+        {
+          "start": 11,
+          "end": 13,
+          "reading": "けんきゅう"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "reading": "ぶ"
+        },
+        {
+          "start": 14,
+          "end": 16,
+          "reading": "めんえき"
+        },
+        {
+          "start": 16,
+          "end": 17,
+          "reading": "がく"
+        },
+        {
+          "start": 17,
+          "end": 19,
+          "reading": "こうざ"
+        },
+        {
+          "start": 21,
+          "end": 22,
+          "reading": "しま"
+        },
+        {
+          "start": 22,
+          "end": 24,
+          "reading": "けんすけ"
+        },
+        {
+          "start": 24,
+          "end": 25,
+          "reading": "きょう"
+        },
+        {
+          "start": 27,
+          "end": 28,
+          "reading": "うみ"
+        },
+        {
+          "start": 28,
+          "end": 30,
+          "reading": "ひろゆき"
+        },
+        {
+          "start": 30,
+          "end": 32,
+          "reading": "きょうじゅ"
+        },
+        {
+          "start": 34,
+          "end": 36,
+          "reading": "けんきゅう"
+        },
+        {
+          "start": 42,
+          "end": 44,
+          "reading": "さいぼう"
+        },
+        {
+          "start": 45,
+          "end": 46,
+          "reading": "かく"
+        },
+        {
+          "start": 47,
+          "end": 48,
+          "reading": "なか"
+        },
+        {
+          "start": 52,
+          "end": 53,
+          "reading": "かく"
+        },
+        {
+          "start": 53,
+          "end": 55,
+          "reading": "こてい"
+        },
+        {
+          "start": 57,
+          "end": 59,
+          "reading": "きのう"
+        },
+        {
+          "start": 59,
+          "end": 61,
+          "reading": "ていか"
+        },
+        {
+          "start": 65,
+          "end": 66,
+          "reading": "ご"
+        },
+        {
+          "start": 67,
+          "end": 69,
+          "reading": "しぜん"
+        },
+        {
+          "start": 69,
+          "end": 71,
+          "reading": "めんえき"
+        },
+        {
+          "start": 71,
+          "end": 73,
+          "reading": "おうとう"
+        },
+        {
+          "start": 74,
+          "end": 76,
+          "reading": "ぞうきょう"
+        },
+        {
+          "start": 78,
+          "end": 79,
+          "reading": "あら"
+        },
+        {
+          "start": 81,
+          "end": 83,
+          "reading": "しく"
+        },
+        {
+          "start": 85,
+          "end": 86,
+          "reading": "あき"
+        }
+      ],
+      "sentences": [
+        {
+          "start": 0,
+          "end": 94,
+          "zhTW": "熊本大學研究所生命科學研究部免疫學講座的髙島謙助理教授、押海裕之教授等人的研究團隊，闡明了細胞核內「核仁」功能下降，會增強後續先天免疫反應的新機制。"
+        }
+      ],
+      "translationZhTW": "熊本大學研究所生命科學研究部免疫學講座的髙島謙助理教授、押海裕之教授等人的研究團隊，闡明了細胞核內「核仁」功能下降，會增強後續先天免疫反應的新機制。"
+    },
+    {
+      "index": 1,
+      "ja": "自然免疫はウイルスや細菌などに素早く応答して私たちの身体を守りますが、なぜ同じ刺激に対する反応の強さが細胞の状態によって異なるのかは、十分に解明されていません。研究グループは、核小体にストレスが加わると、リボソームDNA（rDNA）に由来するRNA–DNAハイブリッドが細胞質に蓄積することを発見しました。これらの自己核酸は自然免疫の情報伝達を部分的に活性化しますが、それだけでは顕著な炎症を誘導せず、後からウイルス感染を模した刺激などが加わると、I型インターフェロンや炎症性サイトカインの産生を増幅させます。この現象を「サイレント・プライミング」と名付けました。",
+      "furiganaSegments": [
+        {
+          "start": 0,
+          "end": 2,
+          "reading": "しぜん"
+        },
+        {
+          "start": 2,
+          "end": 4,
+          "reading": "めんえき"
+        },
+        {
+          "start": 10,
+          "end": 12,
+          "reading": "さいきん"
+        },
+        {
+          "start": 15,
+          "end": 17,
+          "reading": "すばや"
+        },
+        {
+          "start": 18,
+          "end": 20,
+          "reading": "おうとう"
+        },
+        {
+          "start": 22,
+          "end": 23,
+          "reading": "わたし"
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "reading": "しんたい"
+        },
+        {
+          "start": 29,
+          "end": 30,
+          "reading": "まも"
+        },
+        {
+          "start": 37,
+          "end": 38,
+          "reading": "おな"
+        },
+        {
+          "start": 39,
+          "end": 41,
+          "reading": "しげき"
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "reading": "たい"
+        },
+        {
+          "start": 45,
+          "end": 47,
+          "reading": "はんのう"
+        },
+        {
+          "start": 48,
+          "end": 49,
+          "reading": "つよ"
+        },
+        {
+          "start": 51,
+          "end": 53,
+          "reading": "さいぼう"
+        },
+        {
+          "start": 54,
+          "end": 56,
+          "reading": "じょうたい"
+        },
+        {
+          "start": 60,
+          "end": 61,
+          "reading": "こと"
+        },
+        {
+          "start": 67,
+          "end": 69,
+          "reading": "じゅうぶん"
+        },
+        {
+          "start": 70,
+          "end": 72,
+          "reading": "かいめい"
+        },
+        {
+          "start": 80,
+          "end": 82,
+          "reading": "けんきゅう"
+        },
+        {
+          "start": 88,
+          "end": 89,
+          "reading": "かく"
+        },
+        {
+          "start": 89,
+          "end": 91,
+          "reading": "こてい"
+        },
+        {
+          "start": 97,
+          "end": 98,
+          "reading": "くわ"
+        },
+        {
+          "start": 117,
+          "end": 119,
+          "reading": "ゆらい"
+        },
+        {
+          "start": 135,
+          "end": 137,
+          "reading": "さいぼう"
+        },
+        {
+          "start": 137,
+          "end": 138,
+          "reading": "しつ"
+        },
+        {
+          "start": 139,
+          "end": 141,
+          "reading": "ちくせき"
+        },
+        {
+          "start": 146,
+          "end": 148,
+          "reading": "はっけん"
+        },
+        {
+          "start": 157,
+          "end": 159,
+          "reading": "じこ"
+        },
+        {
+          "start": 159,
+          "end": 161,
+          "reading": "かくさん"
+        },
+        {
+          "start": 162,
+          "end": 164,
+          "reading": "しぜん"
+        },
+        {
+          "start": 164,
+          "end": 166,
+          "reading": "めんえき"
+        },
+        {
+          "start": 167,
+          "end": 169,
+          "reading": "じょうほう"
+        },
+        {
+          "start": 169,
+          "end": 171,
+          "reading": "でんたつ"
+        },
+        {
+          "start": 172,
+          "end": 174,
+          "reading": "ぶぶん"
+        },
+        {
+          "start": 174,
+          "end": 175,
+          "reading": "てき"
+        },
+        {
+          "start": 176,
+          "end": 178,
+          "reading": "かっせい"
+        },
+        {
+          "start": 178,
+          "end": 179,
+          "reading": "か"
+        },
+        {
+          "start": 190,
+          "end": 192,
+          "reading": "けんちょ"
+        },
+        {
+          "start": 193,
+          "end": 195,
+          "reading": "えんしょう"
+        },
+        {
+          "start": 196,
+          "end": 198,
+          "reading": "ゆうどう"
+        },
+        {
+          "start": 201,
+          "end": 202,
+          "reading": "ご"
+        },
+        {
+          "start": 208,
+          "end": 210,
+          "reading": "かんせん"
+        },
+        {
+          "start": 211,
+          "end": 212,
+          "reading": "も"
+        },
+        {
+          "start": 214,
+          "end": 216,
+          "reading": "しげき"
+        },
+        {
+          "start": 219,
+          "end": 220,
+          "reading": "くわ"
+        },
+        {
+          "start": 225,
+          "end": 226,
+          "reading": "がた"
+        },
+        {
+          "start": 235,
+          "end": 237,
+          "reading": "えんしょう"
+        },
+        {
+          "start": 237,
+          "end": 238,
+          "reading": "せい"
+        },
+        {
+          "start": 245,
+          "end": 246,
+          "reading": "さん"
+        },
+        {
+          "start": 246,
+          "end": 247,
+          "reading": "せい"
+        },
+        {
+          "start": 248,
+          "end": 250,
+          "reading": "ぞうふく"
+        },
+        {
+          "start": 257,
+          "end": 259,
+          "reading": "げんしょう"
+        },
+        {
+          "start": 275,
+          "end": 277,
+          "reading": "なづ"
+        }
+      ],
+      "sentences": [
+        {
+          "start": 0,
+          "end": 80,
+          "zhTW": "先天免疫能迅速回應病毒與細菌等，保護我們的身體，但為什麼面對相同刺激時，反應強度會因細胞狀態而異，目前尚未充分釐清。"
+        },
+        {
+          "start": 80,
+          "end": 153,
+          "zhTW": "研究團隊發現，當核仁承受壓力時，源自核糖體DNA（rDNA）的RNA–DNA雜合體會累積在細胞質中。"
+        },
+        {
+          "start": 153,
+          "end": 255,
+          "zhTW": "這些自體核酸會部分活化先天免疫的訊息傳遞，但光憑這一點並不會引發明顯的發炎；之後若再受到模擬病毒感染的刺激等，就會放大第一型干擾素與發炎性細胞激素的產生。"
+        },
+        {
+          "start": 255,
+          "end": 282,
+          "zhTW": "研究團隊將這種現象命名為「靜默致敏（silent priming）」。"
+        }
+      ],
+      "translationZhTW": "先天免疫能迅速回應病毒與細菌等，保護我們的身體，但為什麼面對相同刺激時，反應強度會因細胞狀態而異，目前尚未充分釐清。研究團隊發現，當核仁承受壓力時，源自核糖體DNA（rDNA）的RNA–DNA雜合體會累積在細胞質中。這些自體核酸會部分活化先天免疫的訊息傳遞，但光憑這一點並不會引發明顯的發炎；之後若再受到模擬病毒感染的刺激等，就會放大第一型干擾素與發炎性細胞激素的產生。研究團隊將這種現象命名為「靜默致敏（silent priming）」。"
+    },
+    {
+      "index": 2,
+      "ja": "さらに、さまざまながん細胞や、先天性の造血障害であるダイアモンド・ブラックファン貧血（DBA）に関連する実験系に加え、新型コロナワクチン（mRNA-LNPワクチン）で刺激したマクロファージでも、この自己核酸の蓄積を確認しました。これは細胞へのストレスが炎症の起こりやすさを左右する新たな分子機構を提示する成果です。",
+      "furiganaSegments": [
+        {
+          "start": 11,
+          "end": 13,
+          "reading": "さいぼう"
+        },
+        {
+          "start": 15,
+          "end": 17,
+          "reading": "せんてん"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "reading": "せい"
+        },
+        {
+          "start": 19,
+          "end": 21,
+          "reading": "ぞうけつ"
+        },
+        {
+          "start": 21,
+          "end": 23,
+          "reading": "しょうがい"
+        },
+        {
+          "start": 40,
+          "end": 42,
+          "reading": "ひんけつ"
+        },
+        {
+          "start": 48,
+          "end": 50,
+          "reading": "かんれん"
+        },
+        {
+          "start": 52,
+          "end": 54,
+          "reading": "じっけん"
+        },
+        {
+          "start": 54,
+          "end": 55,
+          "reading": "けい"
+        },
+        {
+          "start": 56,
+          "end": 57,
+          "reading": "くわ"
+        },
+        {
+          "start": 59,
+          "end": 61,
+          "reading": "しんがた"
+        },
+        {
+          "start": 83,
+          "end": 85,
+          "reading": "しげき"
+        },
+        {
+          "start": 99,
+          "end": 101,
+          "reading": "じこ"
+        },
+        {
+          "start": 101,
+          "end": 103,
+          "reading": "かくさん"
+        },
+        {
+          "start": 104,
+          "end": 106,
+          "reading": "ちくせき"
+        },
+        {
+          "start": 107,
+          "end": 109,
+          "reading": "かくにん"
+        },
+        {
+          "start": 117,
+          "end": 119,
+          "reading": "さいぼう"
+        },
+        {
+          "start": 126,
+          "end": 128,
+          "reading": "えんしょう"
+        },
+        {
+          "start": 129,
+          "end": 130,
+          "reading": "お"
+        },
+        {
+          "start": 136,
+          "end": 138,
+          "reading": "さゆう"
+        },
+        {
+          "start": 140,
+          "end": 141,
+          "reading": "あら"
+        },
+        {
+          "start": 143,
+          "end": 145,
+          "reading": "ぶんし"
+        },
+        {
+          "start": 145,
+          "end": 147,
+          "reading": "きこう"
+        },
+        {
+          "start": 148,
+          "end": 150,
+          "reading": "ていじ"
+        },
+        {
+          "start": 152,
+          "end": 154,
+          "reading": "せいか"
+        }
+      ],
+      "sentences": [
+        {
+          "start": 0,
+          "end": 114,
+          "zhTW": "此外，在各種癌細胞、與先天性造血障礙「戴蒙德–布萊克凡貧血（DBA）」相關的實驗系統，以及以新冠疫苗（mRNA-LNP疫苗）刺激的巨噬細胞中，也確認了這種自體核酸的累積。"
+        },
+        {
+          "start": 114,
+          "end": 157,
+          "zhTW": "這項成果提出了細胞所受壓力左右發炎發生難易度的新分子機制。"
+        }
+      ],
+      "translationZhTW": "此外，在各種癌細胞、與先天性造血障礙「戴蒙德–布萊克凡貧血（DBA）」相關的實驗系統，以及以新冠疫苗（mRNA-LNP疫苗）刺激的巨噬細胞中，也確認了這種自體核酸的累積。這項成果提出了細胞所受壓力左右發炎發生難易度的新分子機制。"
+    },
+    {
+      "index": 3,
+      "ja": "本研究成果は、2026年12月15日（現地時間）付で科学誌「Nature Communications」のオンライン版に掲載されました。",
+      "furiganaSegments": [
+        {
+          "start": 0,
+          "end": 1,
+          "reading": "ほん"
+        },
+        {
+          "start": 1,
+          "end": 3,
+          "reading": "けんきゅう"
+        },
+        {
+          "start": 3,
+          "end": 5,
+          "reading": "せいか"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "reading": "ねん"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "reading": "つき"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "reading": "にち"
+        },
+        {
+          "start": 19,
+          "end": 21,
+          "reading": "げんち"
+        },
+        {
+          "start": 21,
+          "end": 23,
+          "reading": "じかん"
+        },
+        {
+          "start": 24,
+          "end": 25,
+          "reading": "づけ"
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "reading": "かがく"
+        },
+        {
+          "start": 28,
+          "end": 29,
+          "reading": "し"
+        },
+        {
+          "start": 58,
+          "end": 59,
+          "reading": "ばん"
+        },
+        {
+          "start": 60,
+          "end": 62,
+          "reading": "けいさい"
+        }
+      ],
+      "sentences": [
+        {
+          "start": 0,
+          "end": 68,
+          "zhTW": "本研究成果已於2026年12月15日（當地時間）刊登於科學期刊《Nature Communications》線上版。"
+        }
+      ],
+      "translationZhTW": "本研究成果已於2026年12月15日（當地時間）刊登於科學期刊《Nature Communications》線上版。"
+    }
+  ],
+  "vocabHighlights": [
+    {
+      "term": "大学院",
+      "lemma": "大学院",
+      "reading": "だいがくいん",
+      "jlpt": "N3",
+      "colorToken": "jlpt-n3",
+      "paragraphIndex": 0,
+      "startOffset": 4,
+      "endOffset": 7,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "研究所；研究生院",
+          "examples": [],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "大学を卒業した人がさらに研究する学校。",
+          "examplesJa": [],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "科学",
+      "lemma": "科学",
+      "reading": "かがく",
+      "jlpt": "N4",
+      "colorToken": "jlpt-n4",
+      "paragraphIndex": 0,
+      "startOffset": 9,
+      "endOffset": 11,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "科學",
+          "examples": [],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "自然や社会の仕組みを研究する学問。",
+          "examplesJa": [],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "研究",
+      "lemma": "研究",
+      "reading": "けんきゅう",
+      "jlpt": "N4",
+      "colorToken": "jlpt-n4",
+      "paragraphIndex": 0,
+      "startOffset": 11,
+      "endOffset": 13,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞／可接する",
+          "meaning": "研究",
+          "examples": [
+            {
+              "ja": "環境問題を研究しています。",
+              "zh": "我在研究環境問題。"
+            }
+          ],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞／可接する",
+          "definitionJa": "物事を深く調べて明らかにすること。",
+          "examplesJa": [
+            "大学で研究を続ける。"
+          ],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "免疫",
+      "lemma": "免疫",
+      "reading": "めんえき",
+      "jlpt": "N1",
+      "colorToken": "jlpt-n1",
+      "paragraphIndex": 0,
+      "startOffset": 14,
+      "endOffset": 16,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "免疫",
+          "examples": [],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "病気にかかりにくくする体の働き。",
+          "examplesJa": [],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "教授",
+      "lemma": "教授",
+      "reading": "きょうじゅ",
+      "jlpt": "N2",
+      "colorToken": "jlpt-n2",
+      "paragraphIndex": 0,
+      "startOffset": 30,
+      "endOffset": 32,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "教授",
+          "examples": [],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "大学などで研究や教育をする職の人。",
+          "examplesJa": [],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "細胞",
+      "lemma": "細胞",
+      "reading": "さいぼう",
+      "jlpt": "N2",
+      "colorToken": "jlpt-n2",
+      "paragraphIndex": 0,
+      "startOffset": 42,
+      "endOffset": 44,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "細胞",
+          "examples": [],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "生き物の体を作る基本の単位。",
+          "examplesJa": [],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "機能",
+      "lemma": "機能",
+      "reading": "きのう",
+      "jlpt": "N3",
+      "colorToken": "jlpt-n3",
+      "paragraphIndex": 0,
+      "startOffset": 57,
+      "endOffset": 59,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞／可接する",
+          "meaning": "功能；運作",
+          "examples": [],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞／可接する",
+          "definitionJa": "物が持っている働き。",
+          "examplesJa": [],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "ウイルス",
+      "lemma": "ウイルス",
+      "reading": "ういるす",
+      "jlpt": "N3",
+      "colorToken": "jlpt-n3",
+      "paragraphIndex": 1,
+      "startOffset": 5,
+      "endOffset": 9,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "病毒",
+          "examples": [],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "生き物の細胞に入って増える、非常に小さなもの。",
+          "examplesJa": [],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "解明",
+      "lemma": "解明",
+      "reading": "かいめい",
+      "jlpt": "N1",
+      "colorToken": "jlpt-n1",
+      "paragraphIndex": 1,
+      "startOffset": 70,
+      "endOffset": 72,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞／可接する",
+          "meaning": "解明；弄清楚",
+          "examples": [],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞／可接する",
+          "definitionJa": "分からなかったことを明らかにすること。",
+          "examplesJa": [],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "時間",
+      "lemma": "時間",
+      "reading": "じかん",
+      "jlpt": "N5",
+      "colorToken": "jlpt-n5",
+      "paragraphIndex": 3,
+      "startOffset": 21,
+      "endOffset": 23,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "時間",
+          "examples": [
+            {
+              "ja": "時間がありません。",
+              "zh": "沒有時間。"
+            }
+          ],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "時の長さ。",
+          "examplesJa": [
+            "待ち時間が長い。"
+          ],
+          "conjugations": {}
+        }
+      }
+    }
+  ],
+  "grammarNotes": [
+    {
+      "id": "te-iru",
+      "pattern": "〜ている",
+      "jlpt": "N5",
+      "connection": "動詞て形＋いる",
+      "zhTW": "表示動作正在進行，或結果／狀態持續。",
+      "ja": "動作の継続や状態の継続を表す。",
+      "example": {
+        "ja": "本を読んでいます。",
+        "zh": "我正在讀書。"
+      },
+      "paragraphIndex": 1,
+      "startOffset": 74,
+      "endOffset": 79,
+      "matchedText": "ていません"
+    }
+  ],
+  "summary": {
+    "zhTW": [
+      "熊本大學研究所生命科學研究部免疫學講座的髙島謙助理教授、押海裕之教授等人的研究團隊，闡明了細胞核內「核仁」功能下降，會增強後續先天免疫反應的新機制。",
+      "先天免疫能迅速回應病毒與細菌等，保護我們的身體，但為什麼面對相同刺激時，反應強度會因細胞狀態而異，目前尚未充分釐清。",
+      "研究團隊發現，當核仁承受壓力時，源自核糖體DNA（rDNA）的RNA–DNA雜合體會累積在細胞質中。"
+    ],
+    "ja": [
+      "熊本大学大学院生命科学研究部免疫学講座の髙島謙助教、押海裕之教授らの研究グループは、細胞の核の中にある「核小体」の機能低下が、その後の自然免疫応答を増強する新たな仕組みを明らかにしました。",
+      "自然免疫はウイルスや細菌などに素早く応答して私たちの身体を守りますが、なぜ同じ刺激に対する反応の強さが細胞の状態によって異なるのかは、十分に解明されていません。",
+      "研究グループは、核小体にストレスが加わると、リボソームDNA（rDNA）に由来するRNA–DNAハイブリッドが細胞質に蓄積することを発見しました。"
+    ]
+  },
+  "translation": {
+    "fullZhTW": "熊本大學研究所生命科學研究部免疫學講座的髙島謙助理教授、押海裕之教授等人的研究團隊，闡明了細胞核內「核仁」功能下降，會增強後續先天免疫反應的新機制。\n先天免疫能迅速回應病毒與細菌等，保護我們的身體，但為什麼面對相同刺激時，反應強度會因細胞狀態而異，目前尚未充分釐清。研究團隊發現，當核仁承受壓力時，源自核糖體DNA（rDNA）的RNA–DNA雜合體會累積在細胞質中。這些自體核酸會部分活化先天免疫的訊息傳遞，但光憑這一點並不會引發明顯的發炎；之後若再受到模擬病毒感染的刺激等，就會放大第一型干擾素與發炎性細胞激素的產生。研究團隊將這種現象命名為「靜默致敏（silent priming）」。\n此外，在各種癌細胞、與先天性造血障礙「戴蒙德–布萊克凡貧血（DBA）」相關的實驗系統，以及以新冠疫苗（mRNA-LNP疫苗）刺激的巨噬細胞中，也確認了這種自體核酸的累積。這項成果提出了細胞所受壓力左右發炎發生難易度的新分子機制。\n本研究成果已於2026年12月15日（當地時間）刊登於科學期刊《Nature Communications》線上版。",
+    "allowSelectionTranslate": true
+  },
+  "translationStatus": "ready"
+}

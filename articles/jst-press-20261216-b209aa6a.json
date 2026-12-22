@@ -1,0 +1,1596 @@
+{
+  "id": "jst-press-20261216-b209aa6a",
+  "source": {
+    "name": "JST プレスリリース",
+    "url": "https://www.jst.go.jp/pr/announce/20261216-3/index.html",
+    "publishedAt": "2026-12-16"
+  },
+  "title": {
+    "ja": "「表面だけ」でできた酸化物を創製～原子数個の原子膜が拓く新たな物質科学～",
+    "ruby": "「{表面|ひょうめん}だけ」でできた{酸化|さんか}{物|ぶつ}を{創製|そうせい}～{原子|げんし}{数|すう}{個|こ}の{原子|げんし}{膜|まく}が{拓|ひら}く{新|あら}たな{物質|ぶっしつ}{科学|かがく}～",
+    "zhTW": "創造出「只有表面」的氧化物～由數個原子層構成的原子膜開拓新的物質科學～"
+  },
+  "audio": {
+    "guideUrl": "audio/jst-press-20261216-b209aa6a.mp3",
+    "durationSec": 118.3,
+    "voice": "VOICEVOX:波音リツ",
+    "status": "ready",
+    "textSha256": "c030afeb0421589f5fcadabd2b6194099320ffbbcc9bac62c91bdfdf4c211c91",
+    "params": {
+      "speakerId": 9,
+      "speedScale": 0.95,
+      "intonationScale": 0.9
+    },
+    "timings": [
+      {
+        "paragraphIndex": 0,
+        "startOffset": 0,
+        "endOffset": 25,
+        "startMs": 0,
+        "endMs": 5248
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 25,
+        "endOffset": 40,
+        "startMs": 5248,
+        "endMs": 7979
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 40,
+        "endOffset": 45,
+        "startMs": 7979,
+        "endMs": 9216
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 45,
+        "endOffset": 50,
+        "startMs": 9216,
+        "endMs": 10443
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 50,
+        "endOffset": 68,
+        "startMs": 10443,
+        "endMs": 13579
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 68,
+        "endOffset": 106,
+        "startMs": 13579,
+        "endMs": 20384
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 106,
+        "endOffset": 140,
+        "startMs": 20384,
+        "endMs": 26400
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 0,
+        "endOffset": 7,
+        "startMs": 26400,
+        "endMs": 27947
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 7,
+        "endOffset": 30,
+        "startMs": 27947,
+        "endMs": 32096
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 30,
+        "endOffset": 53,
+        "startMs": 32096,
+        "endMs": 36053
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 53,
+        "endOffset": 59,
+        "startMs": 36053,
+        "endMs": 37323
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 59,
+        "endOffset": 85,
+        "startMs": 37323,
+        "endMs": 41877
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 85,
+        "endOffset": 105,
+        "startMs": 41877,
+        "endMs": 45280
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 105,
+        "endOffset": 149,
+        "startMs": 45280,
+        "endMs": 52757
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 149,
+        "endOffset": 160,
+        "startMs": 52757,
+        "endMs": 54880
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 160,
+        "endOffset": 164,
+        "startMs": 54880,
+        "endMs": 55637
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 164,
+        "endOffset": 199,
+        "startMs": 55637,
+        "endMs": 61739
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 199,
+        "endOffset": 210,
+        "startMs": 61739,
+        "endMs": 63243
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 210,
+        "endOffset": 235,
+        "startMs": 63243,
+        "endMs": 67424
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 235,
+        "endOffset": 267,
+        "startMs": 67424,
+        "endMs": 72555
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 267,
+        "endOffset": 271,
+        "startMs": 72555,
+        "endMs": 73312
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 271,
+        "endOffset": 294,
+        "startMs": 73312,
+        "endMs": 77259
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 294,
+        "endOffset": 321,
+        "startMs": 77259,
+        "endMs": 82016
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 321,
+        "endOffset": 324,
+        "startMs": 82016,
+        "endMs": 82635
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 324,
+        "endOffset": 341,
+        "startMs": 82635,
+        "endMs": 85771
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 341,
+        "endOffset": 364,
+        "startMs": 85771,
+        "endMs": 89483
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 364,
+        "endOffset": 369,
+        "startMs": 89483,
+        "endMs": 90549
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 369,
+        "endOffset": 404,
+        "startMs": 90549,
+        "endMs": 97205
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 404,
+        "endOffset": 422,
+        "startMs": 97205,
+        "endMs": 100256
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 422,
+        "endOffset": 456,
+        "startMs": 100256,
+        "endMs": 105707
+      },
+      {
+        "paragraphIndex": 2,
+        "startOffset": 0,
+        "endOffset": 7,
+        "startMs": 105707,
+        "endMs": 107232
+      },
+      {
+        "paragraphIndex": 2,
+        "startOffset": 7,
+        "endOffset": 27,
+        "startMs": 107232,
+        "endMs": 112096
+      },
+      {
+        "paragraphIndex": 2,
+        "startOffset": 27,
+        "endOffset": 84,
+        "startMs": 112096,
+        "endMs": 118251
+      }
+    ],
+    "timingsSource": "voicevox-audio_query"
+  },
+  "paragraphs": [
+    {
+      "index": 0,
+      "ja": "名古屋大学未来材料・システム研究所の山本瑛祐助教、長田実教授らの研究グループは、大阪大学、東京大学、北海道大学のグループとの共同研究で、酸化セリウム（セリア）を厚さ約1ナノメートルの単結晶ナノシートとして合成し、蛍石型セリアの表面由来構造のみで構築される規則集積体を作製しました。",
+      "furiganaSegments": [
+        {
+          "start": 0,
+          "end": 5,
+          "reading": "なごやだいがく"
+        },
+        {
+          "start": 5,
+          "end": 7,
+          "reading": "みらい"
+        },
+        {
+          "start": 7,
+          "end": 9,
+          "reading": "ざいりょう"
+        },
+        {
+          "start": 14,
+          "end": 17,
+          "reading": "けんきゅうじょ"
+        },
+        {
+          "start": 18,
+          "end": 20,
+          "reading": "やまもと"
+        },
+        {
+          "start": 20,
+          "end": 21,
+          "reading": "あきら"
+        },
+        {
+          "start": 21,
+          "end": 23,
+          "reading": "ゆうすけ"
+        },
+        {
+          "start": 23,
+          "end": 24,
+          "reading": "きょう"
+        },
+        {
+          "start": 25,
+          "end": 27,
+          "reading": "ながた"
+        },
+        {
+          "start": 27,
+          "end": 28,
+          "reading": "みのる"
+        },
+        {
+          "start": 28,
+          "end": 30,
+          "reading": "きょうじゅ"
+        },
+        {
+          "start": 32,
+          "end": 34,
+          "reading": "けんきゅう"
+        },
+        {
+          "start": 40,
+          "end": 44,
+          "reading": "おおさかだいがく"
+        },
+        {
+          "start": 45,
+          "end": 49,
+          "reading": "とうきょうだいがく"
+        },
+        {
+          "start": 50,
+          "end": 55,
+          "reading": "ほっかいどうだいがく"
+        },
+        {
+          "start": 62,
+          "end": 64,
+          "reading": "きょうどう"
+        },
+        {
+          "start": 64,
+          "end": 66,
+          "reading": "けんきゅう"
+        },
+        {
+          "start": 68,
+          "end": 70,
+          "reading": "さんか"
+        },
+        {
+          "start": 80,
+          "end": 81,
+          "reading": "あつ"
+        },
+        {
+          "start": 82,
+          "end": 83,
+          "reading": "やく"
+        },
+        {
+          "start": 91,
+          "end": 92,
+          "reading": "たん"
+        },
+        {
+          "start": 92,
+          "end": 94,
+          "reading": "けっしょう"
+        },
+        {
+          "start": 102,
+          "end": 104,
+          "reading": "ごうせい"
+        },
+        {
+          "start": 106,
+          "end": 107,
+          "reading": "ほたる"
+        },
+        {
+          "start": 107,
+          "end": 108,
+          "reading": "せき"
+        },
+        {
+          "start": 108,
+          "end": 109,
+          "reading": "がた"
+        },
+        {
+          "start": 113,
+          "end": 115,
+          "reading": "ひょうめん"
+        },
+        {
+          "start": 115,
+          "end": 117,
+          "reading": "ゆらい"
+        },
+        {
+          "start": 117,
+          "end": 119,
+          "reading": "こうぞう"
+        },
+        {
+          "start": 122,
+          "end": 124,
+          "reading": "こうちく"
+        },
+        {
+          "start": 127,
+          "end": 129,
+          "reading": "きそく"
+        },
+        {
+          "start": 129,
+          "end": 131,
+          "reading": "しゅうせき"
+        },
+        {
+          "start": 131,
+          "end": 132,
+          "reading": "たい"
+        },
+        {
+          "start": 133,
+          "end": 135,
+          "reading": "さくせい"
+        }
+      ],
+      "sentences": [
+        {
+          "start": 0,
+          "end": 140,
+          "zhTW": "名古屋大學未來材料．系統研究所的山本瑛祐助理教授、長田實教授等人的研究團隊，與大阪大學、東京大學、北海道大學的團隊共同研究，將氧化鈰（二氧化鈰，ceria）合成為厚度約1奈米的單晶奈米片，並製作出僅由螢石型二氧化鈰的表面來源結構所構成的規則聚集體。"
+        }
+      ],
+      "translationZhTW": "名古屋大學未來材料．系統研究所的山本瑛祐助理教授、長田實教授等人的研究團隊，與大阪大學、東京大學、北海道大學的團隊共同研究，將氧化鈰（二氧化鈰，ceria）合成為厚度約1奈米的單晶奈米片，並製作出僅由螢石型二氧化鈰的表面來源結構所構成的規則聚集體。"
+    },
+    {
+      "index": 1,
+      "ja": "酸化物表面は、結晶内部とは異なる局所配位環境や反応性を持ち、触媒反応やイオン輸送に重要な役割を果たします。本研究では、固相界面活性剤結晶からセリウム種を少しずつ放出させ、それを再び結晶化する独自の合成法により、セリウム原子4層分の厚さを持つ蛍石型単結晶ナノシートを基板などの支えを必要としない形で、選択的に合成しました。さらに、そのコロイド分散液から膜厚を制御した稠密配列膜と自立膜を作製しました。得られたナノシートは、極薄でありながら理想的な蛍石型構造を保持しており、その集積体は表面スラブモデルの実験的類似体とも位置付けられます。さらに、ナノシート自体は700℃まで単結晶性を保持し、集積体も約500℃まで規則的な積層構造を維持しました。また、表面由来構造を主体とする集積膜は、バルクセリアより著しく高い伝導率を示しました。本成果は、非層状酸化物の表面由来構造を独立した構成単位として合成・規則集積する、新たな材料設計手法を示すものであり、今後表面が活躍するイオン伝導体や触媒の設計につながると期待されます。",
+      "furiganaSegments": [
+        {
+          "start": 0,
+          "end": 2,
+          "reading": "さんか"
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "reading": "ぶつ"
+        },
+        {
+          "start": 3,
+          "end": 5,
+          "reading": "ひょうめん"
+        },
+        {
+          "start": 7,
+          "end": 9,
+          "reading": "けっしょう"
+        },
+        {
+          "start": 9,
+          "end": 11,
+          "reading": "ないぶ"
+        },
+        {
+          "start": 13,
+          "end": 14,
+          "reading": "こと"
+        },
+        {
+          "start": 16,
+          "end": 18,
+          "reading": "きょくしょ"
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "reading": "はい"
+        },
+        {
+          "start": 19,
+          "end": 20,
+          "reading": "い"
+        },
+        {
+          "start": 20,
+          "end": 22,
+          "reading": "かんきょう"
+        },
+        {
+          "start": 23,
+          "end": 25,
+          "reading": "はんのう"
+        },
+        {
+          "start": 25,
+          "end": 26,
+          "reading": "せい"
+        },
+        {
+          "start": 27,
+          "end": 28,
+          "reading": "も"
+        },
+        {
+          "start": 30,
+          "end": 32,
+          "reading": "しょくばい"
+        },
+        {
+          "start": 32,
+          "end": 34,
+          "reading": "はんのう"
+        },
+        {
+          "start": 38,
+          "end": 40,
+          "reading": "ゆそう"
+        },
+        {
+          "start": 41,
+          "end": 43,
+          "reading": "じゅうよう"
+        },
+        {
+          "start": 44,
+          "end": 46,
+          "reading": "やくわり"
+        },
+        {
+          "start": 47,
+          "end": 48,
+          "reading": "は"
+        },
+        {
+          "start": 53,
+          "end": 54,
+          "reading": "ほん"
+        },
+        {
+          "start": 54,
+          "end": 56,
+          "reading": "けんきゅう"
+        },
+        {
+          "start": 59,
+          "end": 60,
+          "reading": "かた"
+        },
+        {
+          "start": 60,
+          "end": 61,
+          "reading": "あい"
+        },
+        {
+          "start": 61,
+          "end": 63,
+          "reading": "かいめん"
+        },
+        {
+          "start": 63,
+          "end": 65,
+          "reading": "かっせい"
+        },
+        {
+          "start": 65,
+          "end": 66,
+          "reading": "ざい"
+        },
+        {
+          "start": 66,
+          "end": 68,
+          "reading": "けっしょう"
+        },
+        {
+          "start": 74,
+          "end": 75,
+          "reading": "しゅ"
+        },
+        {
+          "start": 76,
+          "end": 77,
+          "reading": "すこ"
+        },
+        {
+          "start": 80,
+          "end": 82,
+          "reading": "ほうしゅつ"
+        },
+        {
+          "start": 88,
+          "end": 89,
+          "reading": "ふたた"
+        },
+        {
+          "start": 90,
+          "end": 92,
+          "reading": "けっしょう"
+        },
+        {
+          "start": 92,
+          "end": 93,
+          "reading": "か"
+        },
+        {
+          "start": 95,
+          "end": 97,
+          "reading": "どくじ"
+        },
+        {
+          "start": 98,
+          "end": 100,
+          "reading": "ごうせい"
+        },
+        {
+          "start": 100,
+          "end": 101,
+          "reading": "ほう"
+        },
+        {
+          "start": 109,
+          "end": 111,
+          "reading": "げんし"
+        },
+        {
+          "start": 112,
+          "end": 113,
+          "reading": "そう"
+        },
+        {
+          "start": 113,
+          "end": 114,
+          "reading": "ぶん"
+        },
+        {
+          "start": 115,
+          "end": 116,
+          "reading": "あつ"
+        },
+        {
+          "start": 118,
+          "end": 119,
+          "reading": "も"
+        },
+        {
+          "start": 120,
+          "end": 121,
+          "reading": "ほたる"
+        },
+        {
+          "start": 121,
+          "end": 122,
+          "reading": "せき"
+        },
+        {
+          "start": 122,
+          "end": 123,
+          "reading": "がた"
+        },
+        {
+          "start": 123,
+          "end": 124,
+          "reading": "たん"
+        },
+        {
+          "start": 124,
+          "end": 126,
+          "reading": "けっしょう"
+        },
+        {
+          "start": 132,
+          "end": 134,
+          "reading": "きばん"
+        },
+        {
+          "start": 137,
+          "end": 138,
+          "reading": "ささ"
+        },
+        {
+          "start": 140,
+          "end": 142,
+          "reading": "ひつよう"
+        },
+        {
+          "start": 146,
+          "end": 147,
+          "reading": "かたち"
+        },
+        {
+          "start": 149,
+          "end": 151,
+          "reading": "せんたく"
+        },
+        {
+          "start": 151,
+          "end": 152,
+          "reading": "てき"
+        },
+        {
+          "start": 153,
+          "end": 155,
+          "reading": "ごうせい"
+        },
+        {
+          "start": 170,
+          "end": 172,
+          "reading": "ぶんさん"
+        },
+        {
+          "start": 172,
+          "end": 173,
+          "reading": "えき"
+        },
+        {
+          "start": 175,
+          "end": 176,
+          "reading": "まく"
+        },
+        {
+          "start": 176,
+          "end": 177,
+          "reading": "あつ"
+        },
+        {
+          "start": 178,
+          "end": 180,
+          "reading": "せいぎょ"
+        },
+        {
+          "start": 182,
+          "end": 184,
+          "reading": "ちょうみつ"
+        },
+        {
+          "start": 184,
+          "end": 186,
+          "reading": "はいれつ"
+        },
+        {
+          "start": 186,
+          "end": 187,
+          "reading": "まく"
+        },
+        {
+          "start": 188,
+          "end": 190,
+          "reading": "じりつ"
+        },
+        {
+          "start": 190,
+          "end": 191,
+          "reading": "まく"
+        },
+        {
+          "start": 192,
+          "end": 194,
+          "reading": "さくせい"
+        },
+        {
+          "start": 199,
+          "end": 200,
+          "reading": "え"
+        },
+        {
+          "start": 210,
+          "end": 211,
+          "reading": "きょく"
+        },
+        {
+          "start": 211,
+          "end": 212,
+          "reading": "うす"
+        },
+        {
+          "start": 218,
+          "end": 220,
+          "reading": "りそう"
+        },
+        {
+          "start": 220,
+          "end": 221,
+          "reading": "てき"
+        },
+        {
+          "start": 222,
+          "end": 223,
+          "reading": "ほたる"
+        },
+        {
+          "start": 223,
+          "end": 224,
+          "reading": "せき"
+        },
+        {
+          "start": 224,
+          "end": 225,
+          "reading": "がた"
+        },
+        {
+          "start": 225,
+          "end": 227,
+          "reading": "こうぞう"
+        },
+        {
+          "start": 228,
+          "end": 230,
+          "reading": "ほじ"
+        },
+        {
+          "start": 237,
+          "end": 239,
+          "reading": "しゅうせき"
+        },
+        {
+          "start": 239,
+          "end": 240,
+          "reading": "たい"
+        },
+        {
+          "start": 241,
+          "end": 243,
+          "reading": "ひょうめん"
+        },
+        {
+          "start": 250,
+          "end": 252,
+          "reading": "じっけん"
+        },
+        {
+          "start": 252,
+          "end": 253,
+          "reading": "てき"
+        },
+        {
+          "start": 253,
+          "end": 255,
+          "reading": "るいじ"
+        },
+        {
+          "start": 255,
+          "end": 256,
+          "reading": "たい"
+        },
+        {
+          "start": 258,
+          "end": 261,
+          "reading": "いちづ"
+        },
+        {
+          "start": 276,
+          "end": 278,
+          "reading": "じたい"
+        },
+        {
+          "start": 285,
+          "end": 286,
+          "reading": "たん"
+        },
+        {
+          "start": 286,
+          "end": 288,
+          "reading": "けっしょう"
+        },
+        {
+          "start": 288,
+          "end": 289,
+          "reading": "せい"
+        },
+        {
+          "start": 290,
+          "end": 292,
+          "reading": "ほじ"
+        },
+        {
+          "start": 294,
+          "end": 296,
+          "reading": "しゅうせき"
+        },
+        {
+          "start": 296,
+          "end": 297,
+          "reading": "たい"
+        },
+        {
+          "start": 298,
+          "end": 299,
+          "reading": "やく"
+        },
+        {
+          "start": 305,
+          "end": 307,
+          "reading": "きそく"
+        },
+        {
+          "start": 307,
+          "end": 308,
+          "reading": "てき"
+        },
+        {
+          "start": 309,
+          "end": 311,
+          "reading": "せきそう"
+        },
+        {
+          "start": 311,
+          "end": 313,
+          "reading": "こうぞう"
+        },
+        {
+          "start": 314,
+          "end": 316,
+          "reading": "いじ"
+        },
+        {
+          "start": 324,
+          "end": 326,
+          "reading": "ひょうめん"
+        },
+        {
+          "start": 326,
+          "end": 328,
+          "reading": "ゆらい"
+        },
+        {
+          "start": 328,
+          "end": 330,
+          "reading": "こうぞう"
+        },
+        {
+          "start": 331,
+          "end": 333,
+          "reading": "しゅたい"
+        },
+        {
+          "start": 336,
+          "end": 338,
+          "reading": "しゅうせき"
+        },
+        {
+          "start": 338,
+          "end": 339,
+          "reading": "まく"
+        },
+        {
+          "start": 349,
+          "end": 350,
+          "reading": "いちじる"
+        },
+        {
+          "start": 352,
+          "end": 353,
+          "reading": "たか"
+        },
+        {
+          "start": 354,
+          "end": 356,
+          "reading": "でんどう"
+        },
+        {
+          "start": 356,
+          "end": 357,
+          "reading": "りつ"
+        },
+        {
+          "start": 358,
+          "end": 359,
+          "reading": "しめ"
+        },
+        {
+          "start": 364,
+          "end": 365,
+          "reading": "ほん"
+        },
+        {
+          "start": 365,
+          "end": 367,
+          "reading": "せいか"
+        },
+        {
+          "start": 369,
+          "end": 370,
+          "reading": "ひ"
+        },
+        {
+          "start": 370,
+          "end": 372,
+          "reading": "そうじょう"
+        },
+        {
+          "start": 372,
+          "end": 374,
+          "reading": "さんか"
+        },
+        {
+          "start": 374,
+          "end": 375,
+          "reading": "ぶつ"
+        },
+        {
+          "start": 376,
+          "end": 378,
+          "reading": "ひょうめん"
+        },
+        {
+          "start": 378,
+          "end": 380,
+          "reading": "ゆらい"
+        },
+        {
+          "start": 380,
+          "end": 382,
+          "reading": "こうぞう"
+        },
+        {
+          "start": 383,
+          "end": 385,
+          "reading": "どくりつ"
+        },
+        {
+          "start": 387,
+          "end": 389,
+          "reading": "こうせい"
+        },
+        {
+          "start": 389,
+          "end": 391,
+          "reading": "たんい"
+        },
+        {
+          "start": 394,
+          "end": 396,
+          "reading": "ごうせい"
+        },
+        {
+          "start": 397,
+          "end": 399,
+          "reading": "きそく"
+        },
+        {
+          "start": 399,
+          "end": 401,
+          "reading": "しゅうせき"
+        },
+        {
+          "start": 404,
+          "end": 405,
+          "reading": "あら"
+        },
+        {
+          "start": 407,
+          "end": 409,
+          "reading": "ざいりょう"
+        },
+        {
+          "start": 409,
+          "end": 411,
+          "reading": "せっけい"
+        },
+        {
+          "start": 411,
+          "end": 413,
+          "reading": "しゅほう"
+        },
+        {
+          "start": 414,
+          "end": 415,
+          "reading": "しめ"
+        },
+        {
+          "start": 422,
+          "end": 424,
+          "reading": "こんご"
+        },
+        {
+          "start": 424,
+          "end": 426,
+          "reading": "ひょうめん"
+        },
+        {
+          "start": 427,
+          "end": 429,
+          "reading": "かつやく"
+        },
+        {
+          "start": 434,
+          "end": 436,
+          "reading": "でんどう"
+        },
+        {
+          "start": 436,
+          "end": 437,
+          "reading": "たい"
+        },
+        {
+          "start": 438,
+          "end": 440,
+          "reading": "しょくばい"
+        },
+        {
+          "start": 441,
+          "end": 443,
+          "reading": "せっけい"
+        },
+        {
+          "start": 449,
+          "end": 451,
+          "reading": "きたい"
+        }
+      ],
+      "sentences": [
+        {
+          "start": 0,
+          "end": 53,
+          "zhTW": "氧化物表面具有與晶體內部不同的局部配位環境與反應性，在催化反應與離子傳輸中扮演重要角色。"
+        },
+        {
+          "start": 53,
+          "end": 160,
+          "zhTW": "本研究利用獨特的合成法，從固態界面活性劑晶體中一點一點釋出鈰物種，再使其重新結晶，選擇性地合成出厚度相當於4層鈰原子、不需基板等支撐的螢石型單晶奈米片。"
+        },
+        {
+          "start": 160,
+          "end": 199,
+          "zhTW": "此外，還從其膠體分散液製作出膜厚受控的緻密排列膜與自立膜。"
+        },
+        {
+          "start": 199,
+          "end": 267,
+          "zhTW": "所得的奈米片雖然極薄，卻仍保持理想的螢石型結構，其聚集體也可視為表面平板（slab）模型的實驗類比物。"
+        },
+        {
+          "start": 267,
+          "end": 321,
+          "zhTW": "此外，奈米片本身直到700℃仍保持單晶性，聚集體也直到約500℃仍維持規則的堆疊結構。"
+        },
+        {
+          "start": 321,
+          "end": 364,
+          "zhTW": "另外，以表面來源結構為主的聚集膜，顯示出明顯高於塊材二氧化鈰的導電率。"
+        },
+        {
+          "start": 364,
+          "end": 456,
+          "zhTW": "本成果展示了一種新的材料設計方法，可將非層狀氧化物的表面來源結構合成為獨立的構成單元並使其規則聚集，預期將有助於日後設計表面能發揮作用的離子導體與催化劑。"
+        }
+      ],
+      "translationZhTW": "氧化物表面具有與晶體內部不同的局部配位環境與反應性，在催化反應與離子傳輸中扮演重要角色。本研究利用獨特的合成法，從固態界面活性劑晶體中一點一點釋出鈰物種，再使其重新結晶，選擇性地合成出厚度相當於4層鈰原子、不需基板等支撐的螢石型單晶奈米片。此外，還從其膠體分散液製作出膜厚受控的緻密排列膜與自立膜。所得的奈米片雖然極薄，卻仍保持理想的螢石型結構，其聚集體也可視為表面平板（slab）模型的實驗類比物。此外，奈米片本身直到700℃仍保持單晶性，聚集體也直到約500℃仍維持規則的堆疊結構。另外，以表面來源結構為主的聚集膜，顯示出明顯高於塊材二氧化鈰的導電率。本成果展示了一種新的材料設計方法，可將非層狀氧化物的表面來源結構合成為獨立的構成單元並使其規則聚集，預期將有助於日後設計表面能發揮作用的離子導體與催化劑。"
+    },
+    {
+      "index": 2,
+      "ja": "本研究成果は、2026年12月14日（現地時間）付で、米国化学会誌「Journal of the American Chemical Society」に掲載されました。",
+      "furiganaSegments": [
+        {
+          "start": 0,
+          "end": 1,
+          "reading": "ほん"
+        },
+        {
+          "start": 1,
+          "end": 3,
+          "reading": "けんきゅう"
+        },
+        {
+          "start": 3,
+          "end": 5,
+          "reading": "せいか"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "reading": "ねん"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "reading": "つき"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "reading": "にち"
+        },
+        {
+          "start": 19,
+          "end": 21,
+          "reading": "げんち"
+        },
+        {
+          "start": 21,
+          "end": 23,
+          "reading": "じかん"
+        },
+        {
+          "start": 24,
+          "end": 25,
+          "reading": "づけ"
+        },
+        {
+          "start": 27,
+          "end": 29,
+          "reading": "べいこく"
+        },
+        {
+          "start": 29,
+          "end": 30,
+          "reading": "か"
+        },
+        {
+          "start": 30,
+          "end": 32,
+          "reading": "がっかい"
+        },
+        {
+          "start": 32,
+          "end": 33,
+          "reading": "し"
+        },
+        {
+          "start": 76,
+          "end": 78,
+          "reading": "けいさい"
+        }
+      ],
+      "sentences": [
+        {
+          "start": 0,
+          "end": 84,
+          "zhTW": "本研究成果已於2026年12月14日（當地時間）刊登於美國化學會期刊《Journal of the American Chemical Society》。"
+        }
+      ],
+      "translationZhTW": "本研究成果已於2026年12月14日（當地時間）刊登於美國化學會期刊《Journal of the American Chemical Society》。"
+    }
+  ],
+  "vocabHighlights": [
+    {
+      "term": "材料",
+      "lemma": "材料",
+      "reading": "ざいりょう",
+      "jlpt": "N3",
+      "colorToken": "jlpt-n3",
+      "paragraphIndex": 0,
+      "startOffset": 7,
+      "endOffset": 9,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "材料",
+          "examples": [],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "物を作るもとになる物。",
+          "examplesJa": [],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "システム",
+      "lemma": "システム",
+      "reading": "しすてむ",
+      "jlpt": "N3",
+      "colorToken": "jlpt-n3",
+      "paragraphIndex": 0,
+      "startOffset": 10,
+      "endOffset": 14,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "系統",
+          "examples": [],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "いくつかの部分を組み合わせた仕組み。",
+          "examplesJa": [],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "教授",
+      "lemma": "教授",
+      "reading": "きょうじゅ",
+      "jlpt": "N2",
+      "colorToken": "jlpt-n2",
+      "paragraphIndex": 0,
+      "startOffset": 28,
+      "endOffset": 30,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "教授",
+          "examples": [],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "大学などで研究や教育をする職の人。",
+          "examplesJa": [],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "研究",
+      "lemma": "研究",
+      "reading": "けんきゅう",
+      "jlpt": "N4",
+      "colorToken": "jlpt-n4",
+      "paragraphIndex": 0,
+      "startOffset": 32,
+      "endOffset": 34,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞／可接する",
+          "meaning": "研究",
+          "examples": [
+            {
+              "ja": "環境問題を研究しています。",
+              "zh": "我在研究環境問題。"
+            }
+          ],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞／可接する",
+          "definitionJa": "物事を深く調べて明らかにすること。",
+          "examplesJa": [
+            "大学で研究を続ける。"
+          ],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "共同",
+      "lemma": "共同",
+      "reading": "きょうどう",
+      "jlpt": "N2",
+      "colorToken": "jlpt-n2",
+      "paragraphIndex": 0,
+      "startOffset": 62,
+      "endOffset": 64,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞／可接する",
+          "meaning": "共同",
+          "examples": [],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞／可接する",
+          "definitionJa": "二人以上が一緒に行うこと。",
+          "examplesJa": [],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "由来",
+      "lemma": "由来",
+      "reading": "ゆらい",
+      "jlpt": "N1",
+      "colorToken": "jlpt-n1",
+      "paragraphIndex": 0,
+      "startOffset": 115,
+      "endOffset": 117,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞／可接する",
+          "meaning": "由來；源自",
+          "examples": [],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞／可接する",
+          "definitionJa": "物事が起こったもとや、はじまり。",
+          "examplesJa": [],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "構築",
+      "lemma": "構築",
+      "reading": "こうちく",
+      "jlpt": "N1",
+      "colorToken": "jlpt-n1",
+      "paragraphIndex": 0,
+      "startOffset": 122,
+      "endOffset": 124,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞／可接する",
+          "meaning": "構築；建立",
+          "examples": [],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞／可接する",
+          "definitionJa": "組み立てて作り上げること。",
+          "examplesJa": [],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "環境",
+      "lemma": "環境",
+      "reading": "かんきょう",
+      "jlpt": "N3",
+      "colorToken": "jlpt-n3",
+      "paragraphIndex": 1,
+      "startOffset": 20,
+      "endOffset": 22,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "環境",
+          "examples": [],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "人や生き物を取り巻く周りの状態。",
+          "examplesJa": [],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "持ち",
+      "lemma": "持つ",
+      "reading": "もつ",
+      "jlpt": "N4",
+      "colorToken": "jlpt-n4",
+      "paragraphIndex": 1,
+      "startOffset": 27,
+      "endOffset": 29,
+      "dictionary": {
+        "zhTW": {
+          "pos": "五段動詞",
+          "meaning": "拿；持有；擁有",
+          "examples": [],
+          "conjugations": {
+            "辭書形": "持つ",
+            "ます形": "持ちます",
+            "ない形": "持たない",
+            "て形": "持って",
+            "た形": "持った",
+            "ば形": "持てば",
+            "可能形": "持てる",
+            "受身形": "持たれる",
+            "使役形": "持たせる",
+            "意志形": "持とう"
+          }
+        },
+        "ja": {
+          "pos": "五段動詞",
+          "definitionJa": "手に取る。自分のものとして備える。",
+          "examplesJa": [],
+          "conjugations": {
+            "辭書形": "持つ",
+            "ます形": "持ちます",
+            "ない形": "持たない",
+            "て形": "持って",
+            "た形": "持った",
+            "ば形": "持てば",
+            "可能形": "持てる",
+            "受身形": "持たれる",
+            "使役形": "持たせる",
+            "意志形": "持とう"
+          }
+        }
+      }
+    },
+    {
+      "term": "高い",
+      "lemma": "高い",
+      "reading": "たかい",
+      "jlpt": "N5",
+      "colorToken": "jlpt-n5",
+      "paragraphIndex": 1,
+      "startOffset": 352,
+      "endOffset": 354,
+      "dictionary": {
+        "zhTW": {
+          "pos": "い形容詞",
+          "meaning": "高的；貴的",
+          "examples": [],
+          "conjugations": {
+            "辭書形": "高い",
+            "否定": "高くない",
+            "過去": "高かった",
+            "過去否定": "高くなかった",
+            "て形": "高くて",
+            "副詞形": "高く",
+            "ば形": "高ければ"
+          }
+        },
+        "ja": {
+          "pos": "い形容詞",
+          "definitionJa": "位置や値段などが大きい。",
+          "examplesJa": [],
+          "conjugations": {
+            "辭書形": "高い",
+            "否定": "高くない",
+            "過去": "高かった",
+            "過去否定": "高くなかった",
+            "て形": "高くて",
+            "副詞形": "高く",
+            "ば形": "高ければ"
+          }
+        }
+      }
+    },
+    {
+      "term": "時間",
+      "lemma": "時間",
+      "reading": "じかん",
+      "jlpt": "N5",
+      "colorToken": "jlpt-n5",
+      "paragraphIndex": 2,
+      "startOffset": 21,
+      "endOffset": 23,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "時間",
+          "examples": [
+            {
+              "ja": "時間がありません。",
+              "zh": "沒有時間。"
+            }
+          ],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "時の長さ。",
+          "examplesJa": [
+            "待ち時間が長い。"
+          ],
+          "conjugations": {}
+        }
+      }
+    }
+  ],
+  "grammarNotes": [
+    {
+      "id": "nagara",
+      "pattern": "〜ながら",
+      "jlpt": "N4",
+      "connection": "動詞ます形（去ます）＋ながら",
+      "zhTW": "表示同時進行兩個動作，「一邊…一邊…」。",
+      "ja": "二つの動作を同時に行うことを表す。",
+      "example": {
+        "ja": "音楽を聞きながら勉強します。",
+        "zh": "一邊聽音樂一邊讀書。"
+      },
+      "paragraphIndex": 1,
+      "startOffset": 215,
+      "endOffset": 218,
+      "matchedText": "ながら"
+    }
+  ],
+  "summary": {
+    "zhTW": [
+      "名古屋大學未來材料．系統研究所的山本瑛祐助理教授、長田實教授等人的研究團隊，與大阪大學、東京大學、北海道大學的團隊共同研究，將氧化鈰（二氧化鈰，ceria）合成為厚度約1奈米的單晶奈米片，並製作出僅由螢石型二氧化鈰的表面來源結構所構成的規則聚集體。",
+      "氧化物表面具有與晶體內部不同的局部配位環境與反應性，在催化反應與離子傳輸中扮演重要角色。",
+      "本研究利用獨特的合成法，從固態界面活性劑晶體中一點一點釋出鈰物種，再使其重新結晶，選擇性地合成出厚度相當於4層鈰原子、不需基板等支撐的螢石型單晶奈米片。"
+    ],
+    "ja": [
+      "名古屋大学未来材料・システム研究所の山本瑛祐助教、長田実教授らの研究グループは、大阪大学、東京大学、北海道大学のグループとの共同研究で、酸化セリウム（セリア）を厚さ約1ナノメートルの単結晶ナノシートとして合成し、蛍石型セリアの表面由来構造のみで構築される規則集積体を作製しました。",
+      "酸化物表面は、結晶内部とは異なる局所配位環境や反応性を持ち、触媒反応やイオン輸送に重要な役割を果たします。",
+      "本研究では、固相界面活性剤結晶からセリウム種を少しずつ放出させ、それを再び結晶化する独自の合成法により、セリウム原子4層分の厚さを持つ蛍石型単結晶ナノシートを基板などの支えを必要としない形で、選択的に合成しました。"
+    ]
+  },
+  "translation": {
+    "fullZhTW": "名古屋大學未來材料．系統研究所的山本瑛祐助理教授、長田實教授等人的研究團隊，與大阪大學、東京大學、北海道大學的團隊共同研究，將氧化鈰（二氧化鈰，ceria）合成為厚度約1奈米的單晶奈米片，並製作出僅由螢石型二氧化鈰的表面來源結構所構成的規則聚集體。\n氧化物表面具有與晶體內部不同的局部配位環境與反應性，在催化反應與離子傳輸中扮演重要角色。本研究利用獨特的合成法，從固態界面活性劑晶體中一點一點釋出鈰物種，再使其重新結晶，選擇性地合成出厚度相當於4層鈰原子、不需基板等支撐的螢石型單晶奈米片。此外，還從其膠體分散液製作出膜厚受控的緻密排列膜與自立膜。所得的奈米片雖然極薄，卻仍保持理想的螢石型結構，其聚集體也可視為表面平板（slab）模型的實驗類比物。此外，奈米片本身直到700℃仍保持單晶性，聚集體也直到約500℃仍維持規則的堆疊結構。另外，以表面來源結構為主的聚集膜，顯示出明顯高於塊材二氧化鈰的導電率。本成果展示了一種新的材料設計方法，可將非層狀氧化物的表面來源結構合成為獨立的構成單元並使其規則聚集，預期將有助於日後設計表面能發揮作用的離子導體與催化劑。\n本研究成果已於2026年12月14日（當地時間）刊登於美國化學會期刊《Journal of the American Chemical Society》。",
+    "allowSelectionTranslate": true
+  },
+  "translationStatus": "ready"
+}

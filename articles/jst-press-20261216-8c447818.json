@@ -1,0 +1,1354 @@
+{
+  "id": "jst-press-20261216-8c447818",
+  "source": {
+    "name": "JST プレスリリース",
+    "url": "https://www.jst.go.jp/pr/announce/20261216-2/index.html",
+    "publishedAt": "2026-12-16"
+  },
+  "title": {
+    "ja": "発症前から血液で変化するパーキンソン病のシグナルを検出することに成功～測定技術の違いを越えて 病気の変化を映す13種類のタンパク質を抽出～",
+    "ruby": "{発症|はっしょう}{前|まえ}から{血液|けつえき}で{変化|へんか}するパーキンソン{病|びょう}のシグナルを{検出|けんしゅつ}することに{成功|せいこう}～{測定|そくてい}{技術|ぎじゅつ}の{違|ちが}いを{越|こ}えて {病気|びょうき}の{変化|へんか}を{映|うつ}す13{種類|しゅるい}のタンパク{質|しつ}を{抽出|ちゅうしゅつ}～",
+    "zhTW": "成功偵測到發病前就會在血液中變化的帕金森氏症訊號～跨越測量技術的差異 萃取出反映疾病變化的13種蛋白質～"
+  },
+  "audio": {
+    "guideUrl": "audio/jst-press-20261216-8c447818.mp3",
+    "durationSec": 88.7,
+    "voice": "VOICEVOX:波音リツ",
+    "status": "ready",
+    "textSha256": "d6eaa8895d1e9c488430b14039443952cb4595b4f10997f4893a95b014ac384a",
+    "params": {
+      "speakerId": 9,
+      "speedScale": 0.95,
+      "intonationScale": 0.9
+    },
+    "timings": [
+      {
+        "paragraphIndex": 0,
+        "startOffset": 0,
+        "endOffset": 3,
+        "startMs": 0,
+        "endMs": 704
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 3,
+        "endOffset": 37,
+        "startMs": 704,
+        "endMs": 6336
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 37,
+        "endOffset": 66,
+        "startMs": 6336,
+        "endMs": 10805
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 66,
+        "endOffset": 69,
+        "startMs": 10805,
+        "endMs": 11637
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 69,
+        "endOffset": 86,
+        "startMs": 11637,
+        "endMs": 14389
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 86,
+        "endOffset": 103,
+        "startMs": 14389,
+        "endMs": 17088
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 103,
+        "endOffset": 108,
+        "startMs": 17088,
+        "endMs": 17888
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 108,
+        "endOffset": 137,
+        "startMs": 17888,
+        "endMs": 23701
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 137,
+        "endOffset": 162,
+        "startMs": 23701,
+        "endMs": 28928
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 162,
+        "endOffset": 188,
+        "startMs": 28928,
+        "endMs": 33952
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 188,
+        "endOffset": 209,
+        "startMs": 33952,
+        "endMs": 38432
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 209,
+        "endOffset": 235,
+        "startMs": 38432,
+        "endMs": 43189
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 235,
+        "endOffset": 270,
+        "startMs": 43189,
+        "endMs": 49195
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 270,
+        "endOffset": 303,
+        "startMs": 49195,
+        "endMs": 54123
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 303,
+        "endOffset": 311,
+        "startMs": 54123,
+        "endMs": 55307
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 311,
+        "endOffset": 316,
+        "startMs": 55307,
+        "endMs": 56608
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 316,
+        "endOffset": 325,
+        "startMs": 56608,
+        "endMs": 58485
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 325,
+        "endOffset": 345,
+        "startMs": 58485,
+        "endMs": 62069
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 345,
+        "endOffset": 374,
+        "startMs": 62069,
+        "endMs": 67371
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 374,
+        "endOffset": 399,
+        "startMs": 67371,
+        "endMs": 71989
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 399,
+        "endOffset": 427,
+        "startMs": 71989,
+        "endMs": 76693
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 0,
+        "endOffset": 5,
+        "startMs": 76693,
+        "endMs": 77760
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 5,
+        "endOffset": 26,
+        "startMs": 77760,
+        "endMs": 82699
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 26,
+        "endOffset": 74,
+        "startMs": 82699,
+        "endMs": 88672
+      }
+    ],
+    "timingsSource": "voicevox-audio_query"
+  },
+  "paragraphs": [
+    {
+      "index": 0,
+      "ja": "近年、一度に数千種類の血液タンパク質を測るプロテオミクス技術が複数登場し、病気の兆候を捉えるバイオマーカー研究に革新が起きています。一方、測定技術の違いによる結果のブレが、臨床応用への障壁となっていました。このたび、京都大学大学院医学研究科臨床神経学の菊谷明広博士課程学生、月田和人特定講師（帝京大学先端総合研究機構兼務）、同研究科多系統萎縮症治療学講座の山門穂高特定准教授、同大学総合研究推進本部の高橋良輔特定教授、同研究科臨床神経学の松本理器教授らの研究グループは、異なる技術で病気に伴う増減方向が一致するタンパク質を選ぶ方法を開発し、13種類を組み合わせたパーキンソン病の血液シグナルを検出しました。このシグナルは、神経変性、自然免疫の活性化、脂質代謝の調節異常に関連する特徴を持ち、診断の9～12年前に採血された集団でも高くなっていました。異なる測定技術での再現性と生物学的な特徴を確かめ、病気の早期の変化を捉える血液指標の基盤を示した成果です。",
+      "furiganaSegments": [
+        {
+          "start": 0,
+          "end": 2,
+          "reading": "きんねん"
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "reading": "いち"
+        },
+        {
+          "start": 4,
+          "end": 5,
+          "reading": "ど"
+        },
+        {
+          "start": 6,
+          "end": 7,
+          "reading": "すう"
+        },
+        {
+          "start": 7,
+          "end": 8,
+          "reading": "せん"
+        },
+        {
+          "start": 8,
+          "end": 10,
+          "reading": "しゅるい"
+        },
+        {
+          "start": 11,
+          "end": 13,
+          "reading": "けつえき"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "reading": "しつ"
+        },
+        {
+          "start": 19,
+          "end": 20,
+          "reading": "はか"
+        },
+        {
+          "start": 28,
+          "end": 30,
+          "reading": "ぎじゅつ"
+        },
+        {
+          "start": 31,
+          "end": 33,
+          "reading": "ふくすう"
+        },
+        {
+          "start": 33,
+          "end": 35,
+          "reading": "とうじょう"
+        },
+        {
+          "start": 37,
+          "end": 39,
+          "reading": "びょうき"
+        },
+        {
+          "start": 40,
+          "end": 42,
+          "reading": "ちょうこう"
+        },
+        {
+          "start": 43,
+          "end": 44,
+          "reading": "とら"
+        },
+        {
+          "start": 53,
+          "end": 55,
+          "reading": "けんきゅう"
+        },
+        {
+          "start": 56,
+          "end": 58,
+          "reading": "かくしん"
+        },
+        {
+          "start": 59,
+          "end": 60,
+          "reading": "お"
+        },
+        {
+          "start": 66,
+          "end": 68,
+          "reading": "いっぽう"
+        },
+        {
+          "start": 69,
+          "end": 71,
+          "reading": "そくてい"
+        },
+        {
+          "start": 71,
+          "end": 73,
+          "reading": "ぎじゅつ"
+        },
+        {
+          "start": 74,
+          "end": 75,
+          "reading": "ちが"
+        },
+        {
+          "start": 79,
+          "end": 81,
+          "reading": "けっか"
+        },
+        {
+          "start": 86,
+          "end": 88,
+          "reading": "りんしょう"
+        },
+        {
+          "start": 88,
+          "end": 90,
+          "reading": "おうよう"
+        },
+        {
+          "start": 92,
+          "end": 94,
+          "reading": "しょうへき"
+        },
+        {
+          "start": 108,
+          "end": 111,
+          "reading": "きょうとだい"
+        },
+        {
+          "start": 111,
+          "end": 112,
+          "reading": "がく"
+        },
+        {
+          "start": 112,
+          "end": 115,
+          "reading": "だいがくいん"
+        },
+        {
+          "start": 115,
+          "end": 117,
+          "reading": "いがく"
+        },
+        {
+          "start": 117,
+          "end": 119,
+          "reading": "けんきゅう"
+        },
+        {
+          "start": 119,
+          "end": 120,
+          "reading": "か"
+        },
+        {
+          "start": 120,
+          "end": 122,
+          "reading": "りんしょう"
+        },
+        {
+          "start": 122,
+          "end": 124,
+          "reading": "しんけい"
+        },
+        {
+          "start": 124,
+          "end": 125,
+          "reading": "がく"
+        },
+        {
+          "start": 126,
+          "end": 128,
+          "reading": "きくや"
+        },
+        {
+          "start": 128,
+          "end": 130,
+          "reading": "あきひろ"
+        },
+        {
+          "start": 130,
+          "end": 132,
+          "reading": "はかせ"
+        },
+        {
+          "start": 132,
+          "end": 134,
+          "reading": "かてい"
+        },
+        {
+          "start": 134,
+          "end": 136,
+          "reading": "がくせい"
+        },
+        {
+          "start": 137,
+          "end": 139,
+          "reading": "つきだ"
+        },
+        {
+          "start": 139,
+          "end": 141,
+          "reading": "かずと"
+        },
+        {
+          "start": 141,
+          "end": 143,
+          "reading": "とくてい"
+        },
+        {
+          "start": 143,
+          "end": 145,
+          "reading": "こうし"
+        },
+        {
+          "start": 146,
+          "end": 150,
+          "reading": "ていきょうだいがく"
+        },
+        {
+          "start": 150,
+          "end": 152,
+          "reading": "せんたん"
+        },
+        {
+          "start": 152,
+          "end": 154,
+          "reading": "そうごう"
+        },
+        {
+          "start": 154,
+          "end": 156,
+          "reading": "けんきゅう"
+        },
+        {
+          "start": 156,
+          "end": 158,
+          "reading": "きこう"
+        },
+        {
+          "start": 158,
+          "end": 160,
+          "reading": "けんむ"
+        },
+        {
+          "start": 162,
+          "end": 163,
+          "reading": "どう"
+        },
+        {
+          "start": 163,
+          "end": 165,
+          "reading": "けんきゅう"
+        },
+        {
+          "start": 165,
+          "end": 166,
+          "reading": "か"
+        },
+        {
+          "start": 166,
+          "end": 167,
+          "reading": "た"
+        },
+        {
+          "start": 167,
+          "end": 169,
+          "reading": "けいとう"
+        },
+        {
+          "start": 169,
+          "end": 171,
+          "reading": "いしゅく"
+        },
+        {
+          "start": 171,
+          "end": 172,
+          "reading": "しょう"
+        },
+        {
+          "start": 172,
+          "end": 174,
+          "reading": "ちりょう"
+        },
+        {
+          "start": 174,
+          "end": 175,
+          "reading": "がく"
+        },
+        {
+          "start": 175,
+          "end": 177,
+          "reading": "こうざ"
+        },
+        {
+          "start": 178,
+          "end": 180,
+          "reading": "さんもん"
+        },
+        {
+          "start": 180,
+          "end": 182,
+          "reading": "ほたか"
+        },
+        {
+          "start": 182,
+          "end": 184,
+          "reading": "とくてい"
+        },
+        {
+          "start": 184,
+          "end": 185,
+          "reading": "じゅん"
+        },
+        {
+          "start": 185,
+          "end": 187,
+          "reading": "きょうじゅ"
+        },
+        {
+          "start": 188,
+          "end": 189,
+          "reading": "どう"
+        },
+        {
+          "start": 189,
+          "end": 191,
+          "reading": "だいがく"
+        },
+        {
+          "start": 191,
+          "end": 193,
+          "reading": "そうごう"
+        },
+        {
+          "start": 193,
+          "end": 195,
+          "reading": "けんきゅう"
+        },
+        {
+          "start": 195,
+          "end": 197,
+          "reading": "すいしん"
+        },
+        {
+          "start": 197,
+          "end": 199,
+          "reading": "ほんぶ"
+        },
+        {
+          "start": 200,
+          "end": 202,
+          "reading": "たかはし"
+        },
+        {
+          "start": 202,
+          "end": 204,
+          "reading": "りょうすけ"
+        },
+        {
+          "start": 204,
+          "end": 206,
+          "reading": "とくてい"
+        },
+        {
+          "start": 206,
+          "end": 208,
+          "reading": "きょうじゅ"
+        },
+        {
+          "start": 209,
+          "end": 210,
+          "reading": "どう"
+        },
+        {
+          "start": 210,
+          "end": 212,
+          "reading": "けんきゅう"
+        },
+        {
+          "start": 212,
+          "end": 213,
+          "reading": "か"
+        },
+        {
+          "start": 213,
+          "end": 215,
+          "reading": "りんしょう"
+        },
+        {
+          "start": 215,
+          "end": 217,
+          "reading": "しんけい"
+        },
+        {
+          "start": 217,
+          "end": 218,
+          "reading": "がく"
+        },
+        {
+          "start": 219,
+          "end": 221,
+          "reading": "まつもと"
+        },
+        {
+          "start": 221,
+          "end": 222,
+          "reading": "り"
+        },
+        {
+          "start": 222,
+          "end": 223,
+          "reading": "き"
+        },
+        {
+          "start": 223,
+          "end": 225,
+          "reading": "きょうじゅ"
+        },
+        {
+          "start": 227,
+          "end": 229,
+          "reading": "けんきゅう"
+        },
+        {
+          "start": 235,
+          "end": 236,
+          "reading": "こと"
+        },
+        {
+          "start": 238,
+          "end": 240,
+          "reading": "ぎじゅつ"
+        },
+        {
+          "start": 241,
+          "end": 243,
+          "reading": "びょうき"
+        },
+        {
+          "start": 244,
+          "end": 245,
+          "reading": "ともな"
+        },
+        {
+          "start": 246,
+          "end": 248,
+          "reading": "ぞうげん"
+        },
+        {
+          "start": 248,
+          "end": 250,
+          "reading": "ほうこう"
+        },
+        {
+          "start": 251,
+          "end": 253,
+          "reading": "いっち"
+        },
+        {
+          "start": 259,
+          "end": 260,
+          "reading": "しつ"
+        },
+        {
+          "start": 261,
+          "end": 262,
+          "reading": "えら"
+        },
+        {
+          "start": 263,
+          "end": 265,
+          "reading": "ほうほう"
+        },
+        {
+          "start": 266,
+          "end": 268,
+          "reading": "かいはつ"
+        },
+        {
+          "start": 272,
+          "end": 274,
+          "reading": "しゅるい"
+        },
+        {
+          "start": 275,
+          "end": 276,
+          "reading": "く"
+        },
+        {
+          "start": 277,
+          "end": 278,
+          "reading": "あ"
+        },
+        {
+          "start": 287,
+          "end": 288,
+          "reading": "びょう"
+        },
+        {
+          "start": 289,
+          "end": 291,
+          "reading": "けつえき"
+        },
+        {
+          "start": 296,
+          "end": 298,
+          "reading": "けんしゅつ"
+        },
+        {
+          "start": 311,
+          "end": 313,
+          "reading": "しんけい"
+        },
+        {
+          "start": 313,
+          "end": 315,
+          "reading": "へんせい"
+        },
+        {
+          "start": 316,
+          "end": 318,
+          "reading": "しぜん"
+        },
+        {
+          "start": 318,
+          "end": 320,
+          "reading": "めんえき"
+        },
+        {
+          "start": 321,
+          "end": 323,
+          "reading": "かっせい"
+        },
+        {
+          "start": 323,
+          "end": 324,
+          "reading": "か"
+        },
+        {
+          "start": 325,
+          "end": 327,
+          "reading": "ししつ"
+        },
+        {
+          "start": 327,
+          "end": 329,
+          "reading": "たいしゃ"
+        },
+        {
+          "start": 330,
+          "end": 332,
+          "reading": "ちょうせつ"
+        },
+        {
+          "start": 332,
+          "end": 334,
+          "reading": "いじょう"
+        },
+        {
+          "start": 335,
+          "end": 337,
+          "reading": "かんれん"
+        },
+        {
+          "start": 339,
+          "end": 341,
+          "reading": "とくちょう"
+        },
+        {
+          "start": 342,
+          "end": 343,
+          "reading": "も"
+        },
+        {
+          "start": 345,
+          "end": 347,
+          "reading": "しんだん"
+        },
+        {
+          "start": 352,
+          "end": 353,
+          "reading": "ねん"
+        },
+        {
+          "start": 353,
+          "end": 354,
+          "reading": "まえ"
+        },
+        {
+          "start": 355,
+          "end": 357,
+          "reading": "さいけつ"
+        },
+        {
+          "start": 360,
+          "end": 362,
+          "reading": "しゅうだん"
+        },
+        {
+          "start": 364,
+          "end": 365,
+          "reading": "たか"
+        },
+        {
+          "start": 374,
+          "end": 375,
+          "reading": "こと"
+        },
+        {
+          "start": 377,
+          "end": 379,
+          "reading": "そくてい"
+        },
+        {
+          "start": 379,
+          "end": 381,
+          "reading": "ぎじゅつ"
+        },
+        {
+          "start": 383,
+          "end": 385,
+          "reading": "さいげん"
+        },
+        {
+          "start": 385,
+          "end": 386,
+          "reading": "せい"
+        },
+        {
+          "start": 387,
+          "end": 389,
+          "reading": "せいぶつ"
+        },
+        {
+          "start": 389,
+          "end": 390,
+          "reading": "がく"
+        },
+        {
+          "start": 390,
+          "end": 391,
+          "reading": "てき"
+        },
+        {
+          "start": 392,
+          "end": 394,
+          "reading": "とくちょう"
+        },
+        {
+          "start": 395,
+          "end": 396,
+          "reading": "たし"
+        },
+        {
+          "start": 399,
+          "end": 401,
+          "reading": "びょうき"
+        },
+        {
+          "start": 402,
+          "end": 404,
+          "reading": "そうき"
+        },
+        {
+          "start": 405,
+          "end": 407,
+          "reading": "へんか"
+        },
+        {
+          "start": 408,
+          "end": 409,
+          "reading": "とら"
+        },
+        {
+          "start": 411,
+          "end": 413,
+          "reading": "けつえき"
+        },
+        {
+          "start": 413,
+          "end": 415,
+          "reading": "しひょう"
+        },
+        {
+          "start": 416,
+          "end": 418,
+          "reading": "きばん"
+        },
+        {
+          "start": 419,
+          "end": 420,
+          "reading": "しめ"
+        },
+        {
+          "start": 422,
+          "end": 424,
+          "reading": "せいか"
+        }
+      ],
+      "sentences": [
+        {
+          "start": 0,
+          "end": 66,
+          "zhTW": "近年來，出現了多種可一次測量數千種血液蛋白質的蛋白質體學技術，為捕捉疾病徵兆的生物標記研究帶來革新。"
+        },
+        {
+          "start": 66,
+          "end": 103,
+          "zhTW": "另一方面，測量技術不同導致結果出現落差，成為臨床應用的障礙。"
+        },
+        {
+          "start": 103,
+          "end": 303,
+          "zhTW": "京都大學研究所醫學研究科臨床神經學的菊谷明廣博士班學生、月田和人特聘講師（兼任帝京大學先端綜合研究機構）、同研究科多系統萎縮症治療學講座的山門穗高特聘副教授、同大學綜合研究推進本部的高橋良輔特聘教授、同研究科臨床神經學的松本理器教授等人的研究團隊，開發出一種方法，可從不同技術中挑選出與疾病相關的增減方向一致的蛋白質，並偵測到結合13種蛋白質而成的帕金森氏症血液訊號。"
+        },
+        {
+          "start": 303,
+          "end": 374,
+          "zhTW": "這個訊號具有與神經退化、先天免疫活化及脂質代謝調節異常相關的特徵，在診斷前9至12年採血的族群中也偏高。"
+        },
+        {
+          "start": 374,
+          "end": 427,
+          "zhTW": "這項成果確認了在不同測量技術下的重現性與生物學特徵，為捕捉疾病早期變化的血液指標奠定了基礎。"
+        }
+      ],
+      "translationZhTW": "近年來，出現了多種可一次測量數千種血液蛋白質的蛋白質體學技術，為捕捉疾病徵兆的生物標記研究帶來革新。另一方面，測量技術不同導致結果出現落差，成為臨床應用的障礙。京都大學研究所醫學研究科臨床神經學的菊谷明廣博士班學生、月田和人特聘講師（兼任帝京大學先端綜合研究機構）、同研究科多系統萎縮症治療學講座的山門穗高特聘副教授、同大學綜合研究推進本部的高橋良輔特聘教授、同研究科臨床神經學的松本理器教授等人的研究團隊，開發出一種方法，可從不同技術中挑選出與疾病相關的增減方向一致的蛋白質，並偵測到結合13種蛋白質而成的帕金森氏症血液訊號。這個訊號具有與神經退化、先天免疫活化及脂質代謝調節異常相關的特徵，在診斷前9至12年採血的族群中也偏高。這項成果確認了在不同測量技術下的重現性與生物學特徵，為捕捉疾病早期變化的血液指標奠定了基礎。"
+    },
+    {
+      "index": 1,
+      "ja": "本成果は、2026年12月16日（ロンドン時間）に、国際学術誌「Molecular Neurodegeneration」にオンライン掲載されました。",
+      "furiganaSegments": [
+        {
+          "start": 0,
+          "end": 1,
+          "reading": "ほん"
+        },
+        {
+          "start": 1,
+          "end": 3,
+          "reading": "せいか"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "reading": "ねん"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "reading": "つき"
+        },
+        {
+          "start": 15,
+          "end": 16,
+          "reading": "にち"
+        },
+        {
+          "start": 21,
+          "end": 23,
+          "reading": "じかん"
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "reading": "こくさい"
+        },
+        {
+          "start": 28,
+          "end": 30,
+          "reading": "がくじゅつ"
+        },
+        {
+          "start": 30,
+          "end": 31,
+          "reading": "し"
+        },
+        {
+          "start": 66,
+          "end": 68,
+          "reading": "けいさい"
+        }
+      ],
+      "sentences": [
+        {
+          "start": 0,
+          "end": 74,
+          "zhTW": "本成果已於2026年12月16日（倫敦時間）在國際學術期刊《Molecular Neurodegeneration》線上刊登。"
+        }
+      ],
+      "translationZhTW": "本成果已於2026年12月16日（倫敦時間）在國際學術期刊《Molecular Neurodegeneration》線上刊登。"
+    }
+  ],
+  "vocabHighlights": [
+    {
+      "term": "近年",
+      "lemma": "近年",
+      "reading": "きんねん",
+      "jlpt": "N2",
+      "colorToken": "jlpt-n2",
+      "paragraphIndex": 0,
+      "startOffset": 0,
+      "endOffset": 2,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "近年",
+          "examples": [],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "ここ数年。",
+          "examplesJa": [],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "種類",
+      "lemma": "種類",
+      "reading": "しゅるい",
+      "jlpt": "N4",
+      "colorToken": "jlpt-n4",
+      "paragraphIndex": 0,
+      "startOffset": 8,
+      "endOffset": 10,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "種類",
+          "examples": [],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "性質などで分けた、ものの区別。",
+          "examplesJa": [],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "血液",
+      "lemma": "血液",
+      "reading": "けつえき",
+      "jlpt": "N2",
+      "colorToken": "jlpt-n2",
+      "paragraphIndex": 0,
+      "startOffset": 11,
+      "endOffset": 13,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "血液",
+          "examples": [],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "体の中を流れる赤い液体。",
+          "examplesJa": [],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "技術",
+      "lemma": "技術",
+      "reading": "ぎじゅつ",
+      "jlpt": "N3",
+      "colorToken": "jlpt-n3",
+      "paragraphIndex": 0,
+      "startOffset": 28,
+      "endOffset": 30,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "技術；科技",
+          "examples": [],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "物事を上手に行うための方法や能力。",
+          "examplesJa": [],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "捉える",
+      "lemma": "捉える",
+      "reading": "とらえる",
+      "jlpt": "N1",
+      "colorToken": "jlpt-n1",
+      "paragraphIndex": 0,
+      "startOffset": 43,
+      "endOffset": 46,
+      "dictionary": {
+        "zhTW": {
+          "pos": "一段動詞",
+          "meaning": "捕捉；掌握；理解",
+          "examples": [],
+          "conjugations": {
+            "辭書形": "捉える",
+            "ます形": "捉えます",
+            "ない形": "捉えない",
+            "て形": "捉えて",
+            "た形": "捉えた",
+            "ば形": "捉えれば",
+            "可能形": "捉えられる",
+            "受身形": "捉えられる",
+            "使役形": "捉えさせる",
+            "意志形": "捉えよう"
+          }
+        },
+        "ja": {
+          "pos": "一段動詞",
+          "definitionJa": "しっかりつかむ。意味や様子を理解する。",
+          "examplesJa": [],
+          "conjugations": {
+            "辭書形": "捉える",
+            "ます形": "捉えます",
+            "ない形": "捉えない",
+            "て形": "捉えて",
+            "た形": "捉えた",
+            "ば形": "捉えれば",
+            "可能形": "捉えられる",
+            "受身形": "捉えられる",
+            "使役形": "捉えさせる",
+            "意志形": "捉えよう"
+          }
+        }
+      }
+    },
+    {
+      "term": "研究",
+      "lemma": "研究",
+      "reading": "けんきゅう",
+      "jlpt": "N4",
+      "colorToken": "jlpt-n4",
+      "paragraphIndex": 0,
+      "startOffset": 53,
+      "endOffset": 55,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞／可接する",
+          "meaning": "研究",
+          "examples": [
+            {
+              "ja": "環境問題を研究しています。",
+              "zh": "我在研究環境問題。"
+            }
+          ],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞／可接する",
+          "definitionJa": "物事を深く調べて明らかにすること。",
+          "examplesJa": [
+            "大学で研究を続ける。"
+          ],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "大学院",
+      "lemma": "大学院",
+      "reading": "だいがくいん",
+      "jlpt": "N3",
+      "colorToken": "jlpt-n3",
+      "paragraphIndex": 0,
+      "startOffset": 112,
+      "endOffset": 115,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "研究所；研究生院",
+          "examples": [],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "大学を卒業した人がさらに研究する学校。",
+          "examplesJa": [],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "機構",
+      "lemma": "機構",
+      "reading": "きこう",
+      "jlpt": "N1",
+      "colorToken": "jlpt-n1",
+      "paragraphIndex": 0,
+      "startOffset": 156,
+      "endOffset": 158,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "機構；機制",
+          "examples": [],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "全体を動かす仕組みや組織。",
+          "examplesJa": [],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "開発",
+      "lemma": "開発",
+      "reading": "かいはつ",
+      "jlpt": "N3",
+      "colorToken": "jlpt-n3",
+      "paragraphIndex": 0,
+      "startOffset": 266,
+      "endOffset": 268,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞／可接する",
+          "meaning": "開發；研發",
+          "examples": [],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞／可接する",
+          "definitionJa": "新しい物や技術を作り出すこと。",
+          "examplesJa": [],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "高くなっていました",
+      "lemma": "高い",
+      "reading": "たかい",
+      "jlpt": "N5",
+      "colorToken": "jlpt-n5",
+      "paragraphIndex": 0,
+      "startOffset": 364,
+      "endOffset": 373,
+      "dictionary": {
+        "zhTW": {
+          "pos": "い形容詞",
+          "meaning": "高的；貴的",
+          "examples": [],
+          "conjugations": {
+            "辭書形": "高い",
+            "否定": "高くない",
+            "過去": "高かった",
+            "過去否定": "高くなかった",
+            "て形": "高くて",
+            "副詞形": "高く",
+            "ば形": "高ければ"
+          }
+        },
+        "ja": {
+          "pos": "い形容詞",
+          "definitionJa": "位置や値段などが大きい。",
+          "examplesJa": [],
+          "conjugations": {
+            "辭書形": "高い",
+            "否定": "高くない",
+            "過去": "高かった",
+            "過去否定": "高くなかった",
+            "て形": "高くて",
+            "副詞形": "高く",
+            "ば形": "高ければ"
+          }
+        }
+      }
+    },
+    {
+      "term": "時間",
+      "lemma": "時間",
+      "reading": "じかん",
+      "jlpt": "N5",
+      "colorToken": "jlpt-n5",
+      "paragraphIndex": 1,
+      "startOffset": 21,
+      "endOffset": 23,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "時間",
+          "examples": [
+            {
+              "ja": "時間がありません。",
+              "zh": "沒有時間。"
+            }
+          ],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "時の長さ。",
+          "examplesJa": [
+            "待ち時間が長い。"
+          ],
+          "conjugations": {}
+        }
+      }
+    }
+  ],
+  "grammarNotes": [
+    {
+      "id": "te-iru",
+      "pattern": "〜ている",
+      "jlpt": "N5",
+      "connection": "動詞て形＋いる",
+      "zhTW": "表示動作正在進行，或結果／狀態持續。",
+      "ja": "動作の継続や状態の継続を表す。",
+      "example": {
+        "ja": "本を読んでいます。",
+        "zh": "我正在讀書。"
+      },
+      "paragraphIndex": 0,
+      "startOffset": 61,
+      "endOffset": 65,
+      "matchedText": "ています"
+    }
+  ],
+  "summary": {
+    "zhTW": [
+      "近年來，出現了多種可一次測量數千種血液蛋白質的蛋白質體學技術，為捕捉疾病徵兆的生物標記研究帶來革新。",
+      "另一方面，測量技術不同導致結果出現落差，成為臨床應用的障礙。",
+      "京都大學研究所醫學研究科臨床神經學的菊谷明廣博士班學生、月田和人特聘講師（兼任帝京大學先端綜合研究機構）、同研究科多系統萎縮症治療學講座的山門穗高特聘副教授、同大學綜合研究推進本部的高橋良輔特聘教授、同研究科臨床神經學的松本理器教授等人的研究團隊，開發出一種方法，可從不同技術中挑選出與疾病相關的增減方向一致的蛋白質，並偵測到結合13種蛋白質而成的帕金森氏症血液訊號。"
+    ],
+    "ja": [
+      "近年、一度に数千種類の血液タンパク質を測るプロテオミクス技術が複数登場し、病気の兆候を捉えるバイオマーカー研究に革新が起きています。",
+      "一方、測定技術の違いによる結果のブレが、臨床応用への障壁となっていました。",
+      "このたび、京都大学大学院医学研究科臨床神経学の菊谷明広博士課程学生、月田和人特定講師（帝京大学先端総合研究機構兼務）、同研究科多系統萎縮症治療学講座の山門穂高特定准教授、同大学総合研究推進本部の高橋良輔特定教授、同研究科臨床神経学の松本理器教授らの研究グループは、異なる技術で病気に伴う増減方向が一致するタンパク質を選ぶ方法を開発し、13種類を組み合わせたパーキンソン病の血液シグナルを検出しました。"
+    ]
+  },
+  "translation": {
+    "fullZhTW": "近年來，出現了多種可一次測量數千種血液蛋白質的蛋白質體學技術，為捕捉疾病徵兆的生物標記研究帶來革新。另一方面，測量技術不同導致結果出現落差，成為臨床應用的障礙。京都大學研究所醫學研究科臨床神經學的菊谷明廣博士班學生、月田和人特聘講師（兼任帝京大學先端綜合研究機構）、同研究科多系統萎縮症治療學講座的山門穗高特聘副教授、同大學綜合研究推進本部的高橋良輔特聘教授、同研究科臨床神經學的松本理器教授等人的研究團隊，開發出一種方法，可從不同技術中挑選出與疾病相關的增減方向一致的蛋白質，並偵測到結合13種蛋白質而成的帕金森氏症血液訊號。這個訊號具有與神經退化、先天免疫活化及脂質代謝調節異常相關的特徵，在診斷前9至12年採血的族群中也偏高。這項成果確認了在不同測量技術下的重現性與生物學特徵，為捕捉疾病早期變化的血液指標奠定了基礎。\n本成果已於2026年12月16日（倫敦時間）在國際學術期刊《Molecular Neurodegeneration》線上刊登。",
+    "allowSelectionTranslate": true
+  },
+  "translationStatus": "ready"
+}

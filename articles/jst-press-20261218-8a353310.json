@@ -1,0 +1,1300 @@
+{
+  "id": "jst-press-20261218-8a353310",
+  "source": {
+    "name": "JST プレスリリース",
+    "url": "https://www.jst.go.jp/pr/announce/20261218/index.html",
+    "publishedAt": "2026-12-18"
+  },
+  "title": {
+    "ja": "地球温暖化に伴う海洋循環の大転換～過去の超温暖化における海洋大循環の逆転と強化の痕跡を深海堆積物コア試料から発見～",
+    "ruby": "{地球|ちきゅう}{温暖|おんだん}{化|か}に{伴|ともな}う{海洋|かいよう}{循環|じゅんかん}の{大|だい}{転換|てんかん}～{過去|かこ}の{超|ちょう}{温暖|おんだん}{化|か}における{海洋|かいよう}{大|だい}{循環|じゅんかん}の{逆転|ぎゃくてん}と{強化|きょうか}の{痕跡|こんせき}を{深海|しんかい}{堆積|たいせき}{物|ぶつ}コア{試料|しりょう}から{発見|はっけん}～",
+    "zhTW": "因全球暖化導致的海洋環流大轉變～從深海沉積物岩芯樣本發現過去超暖化時期海洋大環流逆轉與增強的痕跡～"
+  },
+  "audio": {
+    "guideUrl": "audio/jst-press-20261218-8a353310.mp3",
+    "durationSec": 88.4,
+    "voice": "VOICEVOX:波音リツ",
+    "status": "ready",
+    "textSha256": "a4ae6eb4e4d7ee9ea7ae7d9a53913a1055e16745977b1b049c81ac6bc4fabccc",
+    "params": {
+      "speakerId": 9,
+      "speedScale": 0.95,
+      "intonationScale": 0.9
+    },
+    "timings": [
+      {
+        "paragraphIndex": 0,
+        "startOffset": 0,
+        "endOffset": 30,
+        "startMs": 0,
+        "endMs": 6304
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 30,
+        "endOffset": 37,
+        "startMs": 6304,
+        "endMs": 7840
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 37,
+        "endOffset": 59,
+        "startMs": 7840,
+        "endMs": 11797
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 59,
+        "endOffset": 65,
+        "startMs": 11797,
+        "endMs": 13355
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 65,
+        "endOffset": 100,
+        "startMs": 13355,
+        "endMs": 20181
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 100,
+        "endOffset": 143,
+        "startMs": 20181,
+        "endMs": 28875
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 143,
+        "endOffset": 162,
+        "startMs": 28875,
+        "endMs": 32267
+      },
+      {
+        "paragraphIndex": 0,
+        "startOffset": 162,
+        "endOffset": 183,
+        "startMs": 32267,
+        "endMs": 35285
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 0,
+        "endOffset": 6,
+        "startMs": 35285,
+        "endMs": 36555
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 6,
+        "endOffset": 24,
+        "startMs": 36555,
+        "endMs": 39947
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 24,
+        "endOffset": 73,
+        "startMs": 39947,
+        "endMs": 48501
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 73,
+        "endOffset": 98,
+        "startMs": 48501,
+        "endMs": 52256
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 98,
+        "endOffset": 112,
+        "startMs": 52256,
+        "endMs": 54219
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 112,
+        "endOffset": 125,
+        "startMs": 54219,
+        "endMs": 56427
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 125,
+        "endOffset": 154,
+        "startMs": 56427,
+        "endMs": 61131
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 154,
+        "endOffset": 167,
+        "startMs": 61131,
+        "endMs": 63755
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 167,
+        "endOffset": 183,
+        "startMs": 63755,
+        "endMs": 66656
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 183,
+        "endOffset": 205,
+        "startMs": 66656,
+        "endMs": 70240
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 205,
+        "endOffset": 210,
+        "startMs": 70240,
+        "endMs": 71307
+      },
+      {
+        "paragraphIndex": 1,
+        "startOffset": 210,
+        "endOffset": 241,
+        "startMs": 71307,
+        "endMs": 76651
+      },
+      {
+        "paragraphIndex": 2,
+        "startOffset": 0,
+        "endOffset": 7,
+        "startMs": 76651,
+        "endMs": 78176
+      },
+      {
+        "paragraphIndex": 2,
+        "startOffset": 7,
+        "endOffset": 27,
+        "startMs": 78176,
+        "endMs": 83221
+      },
+      {
+        "paragraphIndex": 2,
+        "startOffset": 27,
+        "endOffset": 64,
+        "startMs": 83221,
+        "endMs": 88384
+      }
+    ],
+    "timingsSource": "voicevox-audio_query"
+  },
+  "paragraphs": [
+    {
+      "index": 0,
+      "ja": "東京大学大学院工学系研究科の安川和孝准教授と中村謙太郎教授、加藤泰浩教授、高知大学海洋コア国際研究所の田中えりか助教、池原実教授、関西学院大学生命環境学部の桑原佑典助教らによる国際共同研究グループは、約5600万〜5200万年前（古第三紀前期）に発生した複数の超温暖化イベントにおいて、海洋大循環が一時的に逆転するとともに、循環が強まっていたことを明らかにしました。",
+      "furiganaSegments": [
+        {
+          "start": 0,
+          "end": 4,
+          "reading": "とうきょうだいがく"
+        },
+        {
+          "start": 4,
+          "end": 7,
+          "reading": "だいがくいん"
+        },
+        {
+          "start": 7,
+          "end": 9,
+          "reading": "こうがく"
+        },
+        {
+          "start": 9,
+          "end": 10,
+          "reading": "けい"
+        },
+        {
+          "start": 10,
+          "end": 12,
+          "reading": "けんきゅう"
+        },
+        {
+          "start": 12,
+          "end": 13,
+          "reading": "か"
+        },
+        {
+          "start": 14,
+          "end": 16,
+          "reading": "やすかわ"
+        },
+        {
+          "start": 16,
+          "end": 18,
+          "reading": "かずたか"
+        },
+        {
+          "start": 18,
+          "end": 19,
+          "reading": "じゅん"
+        },
+        {
+          "start": 19,
+          "end": 21,
+          "reading": "きょうじゅ"
+        },
+        {
+          "start": 22,
+          "end": 24,
+          "reading": "なかむら"
+        },
+        {
+          "start": 24,
+          "end": 27,
+          "reading": "けんたろう"
+        },
+        {
+          "start": 27,
+          "end": 29,
+          "reading": "きょうじゅ"
+        },
+        {
+          "start": 30,
+          "end": 32,
+          "reading": "かとう"
+        },
+        {
+          "start": 32,
+          "end": 34,
+          "reading": "やすひろ"
+        },
+        {
+          "start": 34,
+          "end": 36,
+          "reading": "きょうじゅ"
+        },
+        {
+          "start": 37,
+          "end": 41,
+          "reading": "こうちだいがく"
+        },
+        {
+          "start": 41,
+          "end": 43,
+          "reading": "かいよう"
+        },
+        {
+          "start": 45,
+          "end": 47,
+          "reading": "こくさい"
+        },
+        {
+          "start": 47,
+          "end": 50,
+          "reading": "けんきゅうじょ"
+        },
+        {
+          "start": 51,
+          "end": 53,
+          "reading": "たなか"
+        },
+        {
+          "start": 56,
+          "end": 57,
+          "reading": "じょ"
+        },
+        {
+          "start": 57,
+          "end": 58,
+          "reading": "きょう"
+        },
+        {
+          "start": 59,
+          "end": 61,
+          "reading": "いけはら"
+        },
+        {
+          "start": 61,
+          "end": 62,
+          "reading": "みのる"
+        },
+        {
+          "start": 62,
+          "end": 64,
+          "reading": "きょうじゅ"
+        },
+        {
+          "start": 65,
+          "end": 71,
+          "reading": "かんせいがくいんだいがく"
+        },
+        {
+          "start": 71,
+          "end": 73,
+          "reading": "せいめい"
+        },
+        {
+          "start": 73,
+          "end": 75,
+          "reading": "かんきょう"
+        },
+        {
+          "start": 75,
+          "end": 77,
+          "reading": "がくぶ"
+        },
+        {
+          "start": 78,
+          "end": 80,
+          "reading": "くわばら"
+        },
+        {
+          "start": 80,
+          "end": 81,
+          "reading": "たすく"
+        },
+        {
+          "start": 81,
+          "end": 82,
+          "reading": "てん"
+        },
+        {
+          "start": 82,
+          "end": 83,
+          "reading": "じょ"
+        },
+        {
+          "start": 83,
+          "end": 84,
+          "reading": "きょう"
+        },
+        {
+          "start": 88,
+          "end": 90,
+          "reading": "こくさい"
+        },
+        {
+          "start": 90,
+          "end": 92,
+          "reading": "きょうどう"
+        },
+        {
+          "start": 92,
+          "end": 94,
+          "reading": "けんきゅう"
+        },
+        {
+          "start": 100,
+          "end": 101,
+          "reading": "やく"
+        },
+        {
+          "start": 105,
+          "end": 106,
+          "reading": "まん"
+        },
+        {
+          "start": 111,
+          "end": 112,
+          "reading": "まん"
+        },
+        {
+          "start": 112,
+          "end": 113,
+          "reading": "ねん"
+        },
+        {
+          "start": 113,
+          "end": 114,
+          "reading": "まえ"
+        },
+        {
+          "start": 115,
+          "end": 116,
+          "reading": "ふる"
+        },
+        {
+          "start": 116,
+          "end": 117,
+          "reading": "だい"
+        },
+        {
+          "start": 117,
+          "end": 119,
+          "reading": "みき"
+        },
+        {
+          "start": 119,
+          "end": 121,
+          "reading": "ぜんき"
+        },
+        {
+          "start": 123,
+          "end": 125,
+          "reading": "はっせい"
+        },
+        {
+          "start": 127,
+          "end": 129,
+          "reading": "ふくすう"
+        },
+        {
+          "start": 130,
+          "end": 131,
+          "reading": "ちょう"
+        },
+        {
+          "start": 131,
+          "end": 133,
+          "reading": "おんだん"
+        },
+        {
+          "start": 133,
+          "end": 134,
+          "reading": "か"
+        },
+        {
+          "start": 143,
+          "end": 145,
+          "reading": "かいよう"
+        },
+        {
+          "start": 145,
+          "end": 146,
+          "reading": "だい"
+        },
+        {
+          "start": 146,
+          "end": 148,
+          "reading": "じゅんかん"
+        },
+        {
+          "start": 149,
+          "end": 151,
+          "reading": "いちじ"
+        },
+        {
+          "start": 151,
+          "end": 152,
+          "reading": "てき"
+        },
+        {
+          "start": 153,
+          "end": 155,
+          "reading": "ぎゃくてん"
+        },
+        {
+          "start": 162,
+          "end": 164,
+          "reading": "じゅんかん"
+        },
+        {
+          "start": 165,
+          "end": 166,
+          "reading": "つよ"
+        },
+        {
+          "start": 174,
+          "end": 175,
+          "reading": "あき"
+        }
+      ],
+      "sentences": [
+        {
+          "start": 0,
+          "end": 183,
+          "zhTW": "由東京大學研究所工學系研究科的安川和孝副教授、中村謙太郎教授、加藤泰浩教授，高知大學海洋岩芯國際研究所的田中Erika助理教授、池原實教授，以及關西學院大學生命環境學部的桑原佑典助理教授等人組成的國際共同研究團隊，證實在約5600萬至5200萬年前（古第三紀早期）發生的多次超暖化事件中，海洋大環流曾暫時逆轉，同時環流也有所增強。"
+        }
+      ],
+      "translationZhTW": "由東京大學研究所工學系研究科的安川和孝副教授、中村謙太郎教授、加藤泰浩教授，高知大學海洋岩芯國際研究所的田中Erika助理教授、池原實教授，以及關西學院大學生命環境學部的桑原佑典助理教授等人組成的國際共同研究團隊，證實在約5600萬至5200萬年前（古第三紀早期）發生的多次超暖化事件中，海洋大環流曾暫時逆轉，同時環流也有所增強。"
+    },
+    {
+      "index": 1,
+      "ja": "本研究では、深海堆積物コア試料の化学分析により、海洋大循環の指標となるシリカ（ケイ素）の埋没フラックスが超温暖化イベント時に北太平洋では増加せず、それ以外の海域では増加したことを初めて示しました。数値シミュレーションの結果、このシリカ埋没の不均質は、海洋大循環の逆転と強化により説明できることが分かりました。全球的な海洋循環の強化は、赤道から極域への熱輸送を増やし、当時の地球温暖化を増幅した可能性があります。本成果は、海洋循環と気候変動の長期的な関係の解明に役立つと期待されます。",
+      "furiganaSegments": [
+        {
+          "start": 0,
+          "end": 1,
+          "reading": "ほん"
+        },
+        {
+          "start": 1,
+          "end": 3,
+          "reading": "けんきゅう"
+        },
+        {
+          "start": 6,
+          "end": 8,
+          "reading": "しんかい"
+        },
+        {
+          "start": 8,
+          "end": 10,
+          "reading": "たいせき"
+        },
+        {
+          "start": 10,
+          "end": 11,
+          "reading": "ぶつ"
+        },
+        {
+          "start": 13,
+          "end": 15,
+          "reading": "しりょう"
+        },
+        {
+          "start": 16,
+          "end": 18,
+          "reading": "かがく"
+        },
+        {
+          "start": 18,
+          "end": 20,
+          "reading": "ぶんせき"
+        },
+        {
+          "start": 24,
+          "end": 26,
+          "reading": "かいよう"
+        },
+        {
+          "start": 26,
+          "end": 27,
+          "reading": "だい"
+        },
+        {
+          "start": 27,
+          "end": 29,
+          "reading": "じゅんかん"
+        },
+        {
+          "start": 30,
+          "end": 32,
+          "reading": "しひょう"
+        },
+        {
+          "start": 41,
+          "end": 42,
+          "reading": "そ"
+        },
+        {
+          "start": 44,
+          "end": 46,
+          "reading": "まいぼつ"
+        },
+        {
+          "start": 52,
+          "end": 53,
+          "reading": "ちょう"
+        },
+        {
+          "start": 53,
+          "end": 55,
+          "reading": "おんだん"
+        },
+        {
+          "start": 55,
+          "end": 56,
+          "reading": "か"
+        },
+        {
+          "start": 60,
+          "end": 61,
+          "reading": "じ"
+        },
+        {
+          "start": 62,
+          "end": 63,
+          "reading": "きた"
+        },
+        {
+          "start": 63,
+          "end": 66,
+          "reading": "たいへいよう"
+        },
+        {
+          "start": 68,
+          "end": 70,
+          "reading": "ぞうか"
+        },
+        {
+          "start": 75,
+          "end": 77,
+          "reading": "いがい"
+        },
+        {
+          "start": 78,
+          "end": 80,
+          "reading": "かいいき"
+        },
+        {
+          "start": 82,
+          "end": 84,
+          "reading": "ぞうか"
+        },
+        {
+          "start": 89,
+          "end": 90,
+          "reading": "はじ"
+        },
+        {
+          "start": 92,
+          "end": 93,
+          "reading": "しめ"
+        },
+        {
+          "start": 98,
+          "end": 100,
+          "reading": "すうち"
+        },
+        {
+          "start": 109,
+          "end": 111,
+          "reading": "けっか"
+        },
+        {
+          "start": 117,
+          "end": 119,
+          "reading": "まいぼつ"
+        },
+        {
+          "start": 120,
+          "end": 121,
+          "reading": "ふ"
+        },
+        {
+          "start": 121,
+          "end": 123,
+          "reading": "きんしつ"
+        },
+        {
+          "start": 125,
+          "end": 127,
+          "reading": "かいよう"
+        },
+        {
+          "start": 127,
+          "end": 128,
+          "reading": "だい"
+        },
+        {
+          "start": 128,
+          "end": 130,
+          "reading": "じゅんかん"
+        },
+        {
+          "start": 131,
+          "end": 133,
+          "reading": "ぎゃくてん"
+        },
+        {
+          "start": 134,
+          "end": 136,
+          "reading": "きょうか"
+        },
+        {
+          "start": 139,
+          "end": 141,
+          "reading": "せつめい"
+        },
+        {
+          "start": 147,
+          "end": 148,
+          "reading": "わ"
+        },
+        {
+          "start": 154,
+          "end": 155,
+          "reading": "ぜん"
+        },
+        {
+          "start": 155,
+          "end": 156,
+          "reading": "たま"
+        },
+        {
+          "start": 156,
+          "end": 157,
+          "reading": "てき"
+        },
+        {
+          "start": 158,
+          "end": 160,
+          "reading": "かいよう"
+        },
+        {
+          "start": 160,
+          "end": 162,
+          "reading": "じゅんかん"
+        },
+        {
+          "start": 163,
+          "end": 165,
+          "reading": "きょうか"
+        },
+        {
+          "start": 167,
+          "end": 169,
+          "reading": "せきどう"
+        },
+        {
+          "start": 171,
+          "end": 172,
+          "reading": "きょく"
+        },
+        {
+          "start": 172,
+          "end": 173,
+          "reading": "いき"
+        },
+        {
+          "start": 175,
+          "end": 176,
+          "reading": "ねつ"
+        },
+        {
+          "start": 176,
+          "end": 178,
+          "reading": "ゆそう"
+        },
+        {
+          "start": 179,
+          "end": 180,
+          "reading": "ふ"
+        },
+        {
+          "start": 183,
+          "end": 185,
+          "reading": "とうじ"
+        },
+        {
+          "start": 186,
+          "end": 188,
+          "reading": "ちきゅう"
+        },
+        {
+          "start": 188,
+          "end": 190,
+          "reading": "おんだん"
+        },
+        {
+          "start": 190,
+          "end": 191,
+          "reading": "か"
+        },
+        {
+          "start": 192,
+          "end": 194,
+          "reading": "ぞうふく"
+        },
+        {
+          "start": 196,
+          "end": 198,
+          "reading": "かのう"
+        },
+        {
+          "start": 198,
+          "end": 199,
+          "reading": "せい"
+        },
+        {
+          "start": 205,
+          "end": 206,
+          "reading": "ほん"
+        },
+        {
+          "start": 206,
+          "end": 208,
+          "reading": "せいか"
+        },
+        {
+          "start": 210,
+          "end": 212,
+          "reading": "かいよう"
+        },
+        {
+          "start": 212,
+          "end": 214,
+          "reading": "じゅんかん"
+        },
+        {
+          "start": 215,
+          "end": 217,
+          "reading": "きこう"
+        },
+        {
+          "start": 217,
+          "end": 219,
+          "reading": "へんどう"
+        },
+        {
+          "start": 220,
+          "end": 222,
+          "reading": "ちょうき"
+        },
+        {
+          "start": 222,
+          "end": 223,
+          "reading": "てき"
+        },
+        {
+          "start": 224,
+          "end": 226,
+          "reading": "かんけい"
+        },
+        {
+          "start": 227,
+          "end": 229,
+          "reading": "かいめい"
+        },
+        {
+          "start": 230,
+          "end": 232,
+          "reading": "やくだ"
+        },
+        {
+          "start": 234,
+          "end": 236,
+          "reading": "きたい"
+        }
+      ],
+      "sentences": [
+        {
+          "start": 0,
+          "end": 98,
+          "zhTW": "本研究透過深海沉積物岩芯樣本的化學分析，首次顯示作為海洋大環流指標的矽（Si）埋藏通量，在超暖化事件期間於北太平洋並未增加，而在其他海域則有所增加。"
+        },
+        {
+          "start": 98,
+          "end": 154,
+          "zhTW": "數值模擬的結果顯示，這種矽埋藏的不均勻現象，可以用海洋大環流的逆轉與增強來解釋。"
+        },
+        {
+          "start": 154,
+          "end": 205,
+          "zhTW": "全球海洋環流的增強，可能增加了從赤道往極地的熱傳輸，進而放大了當時的全球暖化。"
+        },
+        {
+          "start": 205,
+          "end": 241,
+          "zhTW": "本成果有望有助於釐清海洋環流與氣候變遷之間的長期關係。"
+        }
+      ],
+      "translationZhTW": "本研究透過深海沉積物岩芯樣本的化學分析，首次顯示作為海洋大環流指標的矽（Si）埋藏通量，在超暖化事件期間於北太平洋並未增加，而在其他海域則有所增加。數值模擬的結果顯示，這種矽埋藏的不均勻現象，可以用海洋大環流的逆轉與增強來解釋。全球海洋環流的增強，可能增加了從赤道往極地的熱傳輸，進而放大了當時的全球暖化。本成果有望有助於釐清海洋環流與氣候變遷之間的長期關係。"
+    },
+    {
+      "index": 2,
+      "ja": "本研究成果は、2026年12月18日（英国時間）付で、英国科学誌「Nature Communications」に掲載されました。",
+      "furiganaSegments": [
+        {
+          "start": 0,
+          "end": 1,
+          "reading": "ほん"
+        },
+        {
+          "start": 1,
+          "end": 3,
+          "reading": "けんきゅう"
+        },
+        {
+          "start": 3,
+          "end": 5,
+          "reading": "せいか"
+        },
+        {
+          "start": 11,
+          "end": 12,
+          "reading": "ねん"
+        },
+        {
+          "start": 14,
+          "end": 15,
+          "reading": "つき"
+        },
+        {
+          "start": 17,
+          "end": 18,
+          "reading": "にち"
+        },
+        {
+          "start": 19,
+          "end": 21,
+          "reading": "えいこく"
+        },
+        {
+          "start": 21,
+          "end": 23,
+          "reading": "じかん"
+        },
+        {
+          "start": 24,
+          "end": 25,
+          "reading": "づけ"
+        },
+        {
+          "start": 27,
+          "end": 29,
+          "reading": "えいこく"
+        },
+        {
+          "start": 29,
+          "end": 31,
+          "reading": "かがく"
+        },
+        {
+          "start": 31,
+          "end": 32,
+          "reading": "し"
+        },
+        {
+          "start": 56,
+          "end": 58,
+          "reading": "けいさい"
+        }
+      ],
+      "sentences": [
+        {
+          "start": 0,
+          "end": 64,
+          "zhTW": "本研究成果已於2026年12月18日（英國時間）刊登於英國科學期刊《Nature Communications》。"
+        }
+      ],
+      "translationZhTW": "本研究成果已於2026年12月18日（英國時間）刊登於英國科學期刊《Nature Communications》。"
+    }
+  ],
+  "vocabHighlights": [
+    {
+      "term": "大学院",
+      "lemma": "大学院",
+      "reading": "だいがくいん",
+      "jlpt": "N3",
+      "colorToken": "jlpt-n3",
+      "paragraphIndex": 0,
+      "startOffset": 4,
+      "endOffset": 7,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "研究所；研究生院",
+          "examples": [],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "大学を卒業した人がさらに研究する学校。",
+          "examplesJa": [],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "研究",
+      "lemma": "研究",
+      "reading": "けんきゅう",
+      "jlpt": "N4",
+      "colorToken": "jlpt-n4",
+      "paragraphIndex": 0,
+      "startOffset": 10,
+      "endOffset": 12,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞／可接する",
+          "meaning": "研究",
+          "examples": [
+            {
+              "ja": "環境問題を研究しています。",
+              "zh": "我在研究環境問題。"
+            }
+          ],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞／可接する",
+          "definitionJa": "物事を深く調べて明らかにすること。",
+          "examplesJa": [
+            "大学で研究を続ける。"
+          ],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "教授",
+      "lemma": "教授",
+      "reading": "きょうじゅ",
+      "jlpt": "N2",
+      "colorToken": "jlpt-n2",
+      "paragraphIndex": 0,
+      "startOffset": 19,
+      "endOffset": 21,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "教授",
+          "examples": [],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "大学などで研究や教育をする職の人。",
+          "examplesJa": [],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "国際",
+      "lemma": "国際",
+      "reading": "こくさい",
+      "jlpt": "N3",
+      "colorToken": "jlpt-n3",
+      "paragraphIndex": 0,
+      "startOffset": 45,
+      "endOffset": 47,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "國際",
+          "examples": [],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "いくつもの国に関係すること。",
+          "examplesJa": [],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "環境",
+      "lemma": "環境",
+      "reading": "かんきょう",
+      "jlpt": "N3",
+      "colorToken": "jlpt-n3",
+      "paragraphIndex": 0,
+      "startOffset": 73,
+      "endOffset": 75,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "環境",
+          "examples": [],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "人や生き物を取り巻く周りの状態。",
+          "examplesJa": [],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "共同",
+      "lemma": "共同",
+      "reading": "きょうどう",
+      "jlpt": "N2",
+      "colorToken": "jlpt-n2",
+      "paragraphIndex": 0,
+      "startOffset": 90,
+      "endOffset": 92,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞／可接する",
+          "meaning": "共同",
+          "examples": [],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞／可接する",
+          "definitionJa": "二人以上が一緒に行うこと。",
+          "examplesJa": [],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "結果",
+      "lemma": "結果",
+      "reading": "けっか",
+      "jlpt": "N4",
+      "colorToken": "jlpt-n4",
+      "paragraphIndex": 1,
+      "startOffset": 109,
+      "endOffset": 111,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "結果",
+          "examples": [],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "ある原因によって生じた事柄。",
+          "examplesJa": [],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "分かりました",
+      "lemma": "分かる",
+      "reading": "わかる",
+      "jlpt": "N5",
+      "colorToken": "jlpt-n5",
+      "paragraphIndex": 1,
+      "startOffset": 147,
+      "endOffset": 153,
+      "dictionary": {
+        "zhTW": {
+          "pos": "五段動詞",
+          "meaning": "懂；明白",
+          "examples": [],
+          "conjugations": {
+            "辭書形": "分かる",
+            "ます形": "分かります",
+            "ない形": "分からない",
+            "て形": "分かって",
+            "た形": "分かった",
+            "ば形": "分かれば",
+            "可能形": "分かれる",
+            "受身形": "分かられる",
+            "使役形": "分からせる",
+            "意志形": "分かろう"
+          }
+        },
+        "ja": {
+          "pos": "五段動詞",
+          "definitionJa": "意味や内容が理解できる。",
+          "examplesJa": [],
+          "conjugations": {
+            "辭書形": "分かる",
+            "ます形": "分かります",
+            "ない形": "分からない",
+            "て形": "分かって",
+            "た形": "分かった",
+            "ば形": "分かれば",
+            "可能形": "分かれる",
+            "受身形": "分かられる",
+            "使役形": "分からせる",
+            "意志形": "分かろう"
+          }
+        }
+      }
+    },
+    {
+      "term": "解明",
+      "lemma": "解明",
+      "reading": "かいめい",
+      "jlpt": "N1",
+      "colorToken": "jlpt-n1",
+      "paragraphIndex": 1,
+      "startOffset": 227,
+      "endOffset": 229,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞／可接する",
+          "meaning": "解明；弄清楚",
+          "examples": [],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞／可接する",
+          "definitionJa": "分からなかったことを明らかにすること。",
+          "examplesJa": [],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "時間",
+      "lemma": "時間",
+      "reading": "じかん",
+      "jlpt": "N5",
+      "colorToken": "jlpt-n5",
+      "paragraphIndex": 2,
+      "startOffset": 21,
+      "endOffset": 23,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞",
+          "meaning": "時間",
+          "examples": [
+            {
+              "ja": "時間がありません。",
+              "zh": "沒有時間。"
+            }
+          ],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞",
+          "definitionJa": "時の長さ。",
+          "examplesJa": [
+            "待ち時間が長い。"
+          ],
+          "conjugations": {}
+        }
+      }
+    },
+    {
+      "term": "掲載",
+      "lemma": "掲載",
+      "reading": "けいさい",
+      "jlpt": "N1",
+      "colorToken": "jlpt-n1",
+      "paragraphIndex": 2,
+      "startOffset": 56,
+      "endOffset": 58,
+      "dictionary": {
+        "zhTW": {
+          "pos": "名詞／可接する",
+          "meaning": "刊載；登載",
+          "examples": [],
+          "conjugations": {}
+        },
+        "ja": {
+          "pos": "名詞／可接する",
+          "definitionJa": "新聞や雑誌などに記事をのせること。",
+          "examplesJa": [],
+          "conjugations": {}
+        }
+      }
+    }
+  ],
+  "grammarNotes": [
+    {
+      "id": "te-iru",
+      "pattern": "〜ている",
+      "jlpt": "N5",
+      "connection": "動詞て形＋いる",
+      "zhTW": "表示動作正在進行，或結果／狀態持續。",
+      "ja": "動作の継続や状態の継続を表す。",
+      "example": {
+        "ja": "本を読んでいます。",
+        "zh": "我正在讀書。"
+      },
+      "paragraphIndex": 0,
+      "startOffset": 168,
+      "endOffset": 171,
+      "matchedText": "ていた"
+    }
+  ],
+  "summary": {
+    "zhTW": [
+      "由東京大學研究所工學系研究科的安川和孝副教授、中村謙太郎教授、加藤泰浩教授，高知大學海洋岩芯國際研究所的田中Erika助理教授、池原實教授，以及關西學院大學生命環境學部的桑原佑典助理教授等人組成的國際共同研究團隊，證實在約5600萬至5200萬年前（古第三紀早期）發生的多次超暖化事件中，海洋大環流曾暫時逆轉，同時環流也有所增強。",
+      "本研究透過深海沉積物岩芯樣本的化學分析，首次顯示作為海洋大環流指標的矽（Si）埋藏通量，在超暖化事件期間於北太平洋並未增加，而在其他海域則有所增加。",
+      "數值模擬的結果顯示，這種矽埋藏的不均勻現象，可以用海洋大環流的逆轉與增強來解釋。"
+    ],
+    "ja": [
+      "東京大学大学院工学系研究科の安川和孝准教授と中村謙太郎教授、加藤泰浩教授、高知大学海洋コア国際研究所の田中えりか助教、池原実教授、関西学院大学生命環境学部の桑原佑典助教らによる国際共同研究グループは、約5600万〜5200万年前（古第三紀前期）に発生した複数の超温暖化イベントにおいて、海洋大循環が一時的に逆転するとともに、循環が強まっていたことを明らかにしました。",
+      "本研究では、深海堆積物コア試料の化学分析により、海洋大循環の指標となるシリカ（ケイ素）の埋没フラックスが超温暖化イベント時に北太平洋では増加せず、それ以外の海域では増加したことを初めて示しました。",
+      "数値シミュレーションの結果、このシリカ埋没の不均質は、海洋大循環の逆転と強化により説明できることが分かりました。"
+    ]
+  },
+  "translation": {
+    "fullZhTW": "由東京大學研究所工學系研究科的安川和孝副教授、中村謙太郎教授、加藤泰浩教授，高知大學海洋岩芯國際研究所的田中Erika助理教授、池原實教授，以及關西學院大學生命環境學部的桑原佑典助理教授等人組成的國際共同研究團隊，證實在約5600萬至5200萬年前（古第三紀早期）發生的多次超暖化事件中，海洋大環流曾暫時逆轉，同時環流也有所增強。\n本研究透過深海沉積物岩芯樣本的化學分析，首次顯示作為海洋大環流指標的矽（Si）埋藏通量，在超暖化事件期間於北太平洋並未增加，而在其他海域則有所增加。數值模擬的結果顯示，這種矽埋藏的不均勻現象，可以用海洋大環流的逆轉與增強來解釋。全球海洋環流的增強，可能增加了從赤道往極地的熱傳輸，進而放大了當時的全球暖化。本成果有望有助於釐清海洋環流與氣候變遷之間的長期關係。\n本研究成果已於2026年12月18日（英國時間）刊登於英國科學期刊《Nature Communications》。",
+    "allowSelectionTranslate": true
+  },
+  "translationStatus": "ready"
+}
