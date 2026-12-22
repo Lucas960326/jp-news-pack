@@ -1,6 +1,6 @@
 {
   "version": "0.7.0",
-  "generatedAt": "2026-12-21T21:29:17.600Z",
+  "generatedAt": "2026-12-22T12:59:20.127Z",
   "mock": false,
   "articles": [
     {
@@ -19,11 +19,11 @@
       "overallLevel": "N1",
       "charCount": 488,
       "publishedAt": "2026-12-18",
-      "rev": 4,
+      "rev": 6,
       "topic": "environment",
       "audioStatus": "ready",
       "textSha256": "a4ae6eb4e4d7ee9ea7ae7d9a53913a1055e16745977b1b049c81ac6bc4fabccc",
-      "updatedAt": "2026-12-21T21:23:09.176Z"
+      "updatedAt": "2026-12-22T12:59:20.127Z"
     },
     {
       "id": "jst-press-20261218-90c409c3",
@@ -41,11 +41,11 @@
       "overallLevel": "N1",
       "charCount": 984,
       "publishedAt": "2026-12-18",
-      "rev": 4,
+      "rev": 6,
       "topic": "science",
       "audioStatus": "ready",
       "textSha256": "8b5a6ccfb4b5764ecbbe9a0f175ca8d1edaf07aa93021b93fa9192c139a4d9f4",
-      "updatedAt": "2026-12-21T21:23:09.176Z"
+      "updatedAt": "2026-12-22T12:59:20.127Z"
     },
     {
       "id": "jst-press-20261217-d560f172",
@@ -63,11 +63,11 @@
       "overallLevel": "N2",
       "charCount": 601,
       "publishedAt": "2026-12-17",
-      "rev": 4,
+      "rev": 6,
       "topic": "science",
       "audioStatus": "ready",
       "textSha256": "ac857e7fd5af4fb0ba0979b616fd0f3f907feb1a32d0b1c41e36d8460e40521d",
-      "updatedAt": "2026-12-21T21:23:09.176Z"
+      "updatedAt": "2026-12-22T12:59:20.127Z"
     },
     {
       "id": "jst-press-20261216-b209aa6a",
@@ -85,11 +85,11 @@
       "overallLevel": "N1",
       "charCount": 680,
       "publishedAt": "2026-12-16",
-      "rev": 4,
+      "rev": 6,
       "topic": "science",
       "audioStatus": "ready",
       "textSha256": "c030afeb0421589f5fcadabd2b6194099320ffbbcc9bac62c91bdfdf4c211c91",
-      "updatedAt": "2026-12-21T21:23:09.176Z"
+      "updatedAt": "2026-12-22T12:59:20.127Z"
     },
     {
       "id": "jst-press-20261216-8c447818",
@@ -107,11 +107,11 @@
       "overallLevel": "N1",
       "charCount": 501,
       "publishedAt": "2026-12-16",
-      "rev": 4,
+      "rev": 6,
       "topic": "science",
       "audioStatus": "ready",
       "textSha256": "d6eaa8895d1e9c488430b14039443952cb4595b4f10997f4893a95b014ac384a",
-      "updatedAt": "2026-12-21T21:23:09.176Z"
+      "updatedAt": "2026-12-22T12:59:20.127Z"
     }
   ],
   "stage": "pre-audio"
