@@ -1,40 +1,40 @@
 {
   "version": 1,
   "images": {
-    "jst-press-20261218-8a353310": {
-      "kind": "ai",
-      "model": "gemini-3.1-flash-lite-image",
-      "sha256": "e31b0b19c138d873285559c7df1200131a959d2f513da2c0f144d452567c15d6",
-      "bytes": 59816,
-      "createdAt": "2026-12-22T12:10:20.478Z"
-    },
-    "jst-press-20261216-b209aa6a": {
-      "kind": "ai",
-      "model": "gemini-3.1-flash-lite-image",
-      "sha256": "31c80ff5154a806e9eadd67fc146c0b13abf5770057fab5b20a0dc4c5d78d47c",
-      "bytes": 18682,
-      "createdAt": "2026-12-22T12:08:58.303Z"
-    },
     "jst-press-20261216-8c447818": {
       "kind": "ai",
-      "model": "gemini-3.1-flash-lite-image",
-      "sha256": "6b1e4eb9efe28db73948d9ae1ac8166da621bd03cfd8f752c64487720e1828d2",
-      "bytes": 36218,
-      "createdAt": "2026-12-22T12:10:20.309Z"
+      "model": "gemini-nano-banana-3",
+      "sha256": "0ef932705941d43dad6e977c4417bc6e09b27a06c1788a214d4c8719b3bffb5d",
+      "bytes": 46896,
+      "createdAt": "2026-12-22T14:56:53.548Z"
     },
     "jst-press-20261217-d560f172": {
       "kind": "ai",
-      "model": "gemini-3.1-flash-lite-image",
-      "sha256": "fe0d6b96ce801d265ad4ea4f861ba1383a0e766553975cc8ec7e573b92a04dce",
-      "bytes": 64818,
-      "createdAt": "2026-12-22T12:10:20.682Z"
+      "model": "gemini-nano-banana-3",
+      "sha256": "99450f35f89d3dcf3dcfceed02ddef176595408f3421ede12dcdca919e423193",
+      "bytes": 96776,
+      "createdAt": "2026-12-22T14:56:54.510Z"
+    },
+    "jst-press-20261216-b209aa6a": {
+      "kind": "ai",
+      "model": "gemini-nano-banana-3",
+      "sha256": "91c7ad94f3983a17543e8c65134045790a2e4fe339866da1245ca62f26ed5699",
+      "bytes": 29648,
+      "createdAt": "2026-12-22T14:57:06.499Z"
+    },
+    "jst-press-20261218-8a353310": {
+      "kind": "ai",
+      "model": "gemini-nano-banana-3",
+      "sha256": "c8f088c823db77a8dc4696d918cb7558b371e9c35adea7d0d99f2d03a898636a",
+      "bytes": 69286,
+      "createdAt": "2026-12-22T14:57:07.952Z"
     },
     "jst-press-20261218-90c409c3": {
       "kind": "ai",
-      "model": "gemini-3.1-flash-lite-image",
-      "sha256": "9f22b247ed7596d031eaf65ac019ff854c58a7948aefe87d6c3f10fa39a7c078",
-      "bytes": 59730,
-      "createdAt": "2026-12-22T12:10:26.750Z"
+      "model": "gemini-nano-banana-3",
+      "sha256": "3a8bbdbac8b1c77f483468f5f89404f07c1bb3af848bf08a9e1458ef8f9df144",
+      "bytes": 57694,
+      "createdAt": "2026-12-22T14:57:12.262Z"
     }
   }
 }
